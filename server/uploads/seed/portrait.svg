@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1100" viewBox="0 0 900 1100">
+  <title>传承人立绘 · 示意</title>
+  
+  <rect x="0" y="0" width="900" height="1100" fill="#FDFBF5"/>
+  <rect x="16" y="16" width="868" height="1068" fill="none" stroke="#AE7B31" stroke-width="1" opacity="0.55"/>
+  <rect x="24" y="24" width="852" height="1052" fill="none" stroke="#AE7B31" stroke-width="0.5" opacity="0.35"/>
+  <g transform="translate(-45.00000000000004 -55.00000000000005) scale(1.1)">
+    
+    <circle cx="450" cy="460" r="62" fill="#1B1814" opacity="0.10"/>
+    <path d="M360 670 q90 -190 180 0 Z" fill="#2F666D" opacity="0.16"/>
+    <path d="M360 670 q90 -190 180 0" fill="none" stroke="#2F666D" stroke-width="1" opacity="0.5"/>
+    <circle cx="570.0" cy="560.0" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="560.9" cy="605.9" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="534.9" cy="644.9" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="495.9" cy="670.9" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="450.0" cy="680.0" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="404.1" cy="670.9" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="365.1" cy="644.9" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="339.1" cy="605.9" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="330.0" cy="560.0" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="339.1" cy="514.1" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="365.1" cy="475.1" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="404.1" cy="449.1" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="450.0" cy="440.0" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="495.9" cy="449.1" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="534.9" cy="475.1" r="81.6" fill="#E0836F" opacity="0.1"/><circle cx="560.9" cy="514.1" r="81.6" fill="#E0836F" opacity="0.1"/>
+  </g>
+
+</svg>

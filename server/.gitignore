@@ -1,0 +1,10 @@
+node_modules/
+logs/
+*.log
+.env.local
+db/*.sqlite3
+db/_test.sqlite3
+uploads/*
+!uploads/seed/
+.DS_Store
+Thumbs.db

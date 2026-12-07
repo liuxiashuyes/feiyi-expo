@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>花鸟绣</title>
+  
+  <rect x="0" y="0" width="1200" height="800" fill="#FDFBF5"/>
+  <rect x="16" y="16" width="1168" height="768" fill="none" stroke="#AE7B31" stroke-width="1" opacity="0.55"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#AE7B31" stroke-width="0.5" opacity="0.35"/>
+  <g transform="translate(0 0) scale(1)">
+    
+    <path d="M390 440 C480 280, 640 230, 790 350" fill="none" stroke="#1B1814" stroke-width="1.4" opacity="0.45"/>
+    <path d="M480 460 C570 330, 680 310, 750 400" fill="none" stroke="#B93B28" stroke-width="1" opacity="0.5"/>
+    <circle cx="710.0" cy="400.0" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="695.3" cy="455.0" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="655.0" cy="495.3" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="600.0" cy="510.0" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="545.0" cy="495.3" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="504.7" cy="455.0" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="490.0" cy="400.0" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="504.7" cy="345.0" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="545.0" cy="304.7" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="600.0" cy="290.0" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="655.0" cy="304.7" r="74.8" fill="#AE7B31" opacity="0.1"/><circle cx="695.3" cy="345.0" r="74.8" fill="#AE7B31" opacity="0.1"/>
+  </g>
+  <text x="600" y="704" text-anchor="middle" font-family="Noto Serif SC, Songti SC, serif" font-size="42" fill="#1B1814" opacity="0.82">花鸟绣</text>
+  <text x="600" y="742" text-anchor="middle" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="18" fill="#AE7B31" letter-spacing="3">粤绣（广绣）· Ⅶ-20</text>
+  <text x="1160" y="770" text-anchor="end" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="14" fill="#1B1814" opacity="0.4">开发占位图 · 非实物</text>
+</svg>
