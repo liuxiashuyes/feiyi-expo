@@ -10,6 +10,22 @@
 | 素材 | AIGC 图片/音频/视频 + 授权登记 | `assets/`（M5） |
 | 文档 | 需求、接口、自测、测试、合规 | `docs/` |
 
+## 仓库与分支规范
+
+**仓库地址**：https://github.com/liuxiashuyes/feiyi-expo
+
+| 分支 | 用途 |
+|---|---|
+| `main` | 可交付版本，只接受来自 `develop` 的合并（`--no-ff`），每次交付打 `vX.Y.Z` 标签 |
+| `develop` | 集成分支，功能分支在此汇合 |
+| `feature/<模块>` | 功能开发，例：`feature/admin`、`feature/mobile`、`feature/assets` |
+| `fix/<问题>` | 缺陷修复，例：`fix/spa-fallback` |
+
+提交信息格式 `<type>(<scope>): <说明>`，`type ∈ feat / fix / docs / test / chore / refactor`，`scope ∈ server / admin / mobile / assets / docs`。
+例如：`feat(admin): 图集页接入授权字段`。两端共用的编码规范见 `.lingma/rules/project-rules.md`。
+
+当前版本：`v1.0.0`（2026-12-07）。
+
 ## 快速开始（后端）
 
 ```bash
@@ -84,7 +100,8 @@ cd ../server && node app.js        # http://127.0.0.1:3000
 | 文件 | 说明 |
 |---|---|
 | `答辩-拾遗广绣/答辩-拾遗广绣.pptx` | 10 页答辩 PPT（16:9，新中式朱墨：绛红/旧金/素绢，含移动端与管理端真实截图） |
-| `docs/08-答辩讲稿.md` | 2 分钟演示脚本（按秒）+ 12 条随机提问准备 + 演示前检查清单 |
+| `docs/08-答辩讲稿.md` | 2 分钟演示脚本（按秒）+ 14 条随机提问准备 + 演示前检查清单 + 录屏操作步骤 |
+| `dist-submit/<学号>-柳下书-综合大作业-演示.mp4` | 2 分钟演示录屏（按 `docs/08` 第五节自录，110–125 秒） |
 
 源文件在 `答辩-拾遗广绣/slides/*.slide`，改稿后重新合成：`slidep upsert-dsl 答辩-拾遗广绣/答辩-拾遗广绣.pptx --dsl-file <文件> --page-index <0起页码>`。
 
@@ -100,10 +117,14 @@ python scripts/package.py <学号> <姓名>
 
 | 命令 | 作用 |
 |---|---|
-| `npm run reset` | 回滚 → 重建 → 重灌种子（开发用） |
-| `node scripts/api-selftest.js` | 33 条接口自测，结果写 `docs/qa/api-selftest.json` |
-| `node scripts/capture-samples.js` | 采集真实请求/响应样例，用于接口文档 |
-| `node scripts/gen-placeholders.js` | 生成占位图（M5 由 AIGC 素材替换） |
+| `npm run reset`（server） | 回滚 → 重建 → 重灌种子（开发用） |
+| `node server/scripts/api-selftest.js` | 33 条接口自测，结果写 `docs/qa/api-selftest.json` |
+| `node server/scripts/compliance-check.js` | 8 项合规检查，结果写 `docs/qa/compliance.json` |
+| `node server/scripts/clean-qa-residue.js` | 清理自测写入的测试留言 / 草稿项目 / 测试上传文件 |
+| `node server/scripts/capture-samples.js` | 采集真实请求/响应样例，用于接口文档 |
+| `node scripts/screenshots.mjs` | 管理端 10 张截图 + 控制台报错采集（默认 5173，可用 `ADMIN_BASE` 指向 4173） |
+| `node scripts/screenshots-mobile.mjs` | 移动端 7 张截图（390×844） |
+| `python scripts/package.py <学号> <姓名>` | 生成 doc / src 两个提交压缩包 |
 
 ## 文档索引
 
@@ -117,6 +138,9 @@ python scripts/package.py <学号> <姓名>
 | `docs/05-素材来源与授权清单.md` | 6 张 AIGC 图 + TTS 音频的逐条来源与授权 |
 | `docs/06-AI使用声明.md` | 工具、环节、提示词要点、人工修改、边界承诺 |
 | `docs/07-prompts.md` | 图像与语音提示词原文台账 |
+| `docs/08-答辩讲稿.md` | 2 分钟脚本、问答准备、录屏步骤 |
+| `docs/09-通义灵码使用记录.md` | 灵码实际作用、证据路径、与首版声明的更正 |
+| `.lingma/rules/project-rules.md` | 两端共用编码规范（命名 / 样式 / 错误处理 / 提交） |
 | `docs/qa/` | 自测与合规证据（JSON + 截图） |
 
 ## 内容口径
