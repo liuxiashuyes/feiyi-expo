@@ -8,6 +8,7 @@
     dist-submit/<学号>-<姓名>-综合大作业-doc.zip
     dist-submit/<学号>-<姓名>-综合大作业-src.zip
 """
+import glob
 import os
 import sys
 import zipfile
@@ -21,8 +22,11 @@ EXCLUDE_DIRS = {
 }
 EXCLUDE_EXT = {'.log', '.sqlite3', '.pdb'}
 
-DOC_INCLUDE = ['docs', 'README.md']
-SRC_INCLUDE = ['server', 'admin', 'mobile', 'assets']
+DOC_INCLUDE = ['docs', 'README.md', '答辩-拾遗广绣/答辩-拾遗广绣.pptx', '答辩-拾遗广绣/DESIGN.md', '答辩-拾遗广绣/slides']
+SRC_INCLUDE = ['server', 'admin', 'mobile', 'assets', 'scripts', '.lingma', 'package.json']
+
+# doc 包额外收集：演示录屏（若已录制）
+DOC_EXTRA_GLOBS = ['*-综合大作业-演示.mp4', '*-综合大作业-演示.mov']
 
 
 def should_skip(path, name):
@@ -64,12 +68,18 @@ def main():
 
     with zipfile.ZipFile(doc_zip, 'w', zipfile.ZIP_DEFLATED) as zf:
         n = sum(add_tree(zf, p, '') for p in DOC_INCLUDE)
+        for pattern in DOC_EXTRA_GLOBS:
+            for f in glob.glob(os.path.join(ROOT, pattern)):
+                zf.write(f, os.path.basename(f))
+                n += 1
 
     with zipfile.ZipFile(src_zip, 'w', zipfile.ZIP_DEFLATED) as zf:
         m = sum(add_tree(zf, p, '') for p in SRC_INCLUDE)
 
     print(f'doc: {doc_zip}  ({n} files, {os.path.getsize(doc_zip)//1024} KB)')
     print(f'src: {src_zip}  ({m} files, {os.path.getsize(src_zip)//1024} KB)')
+    if not any(glob.glob(os.path.join(ROOT, p)) for p in DOC_EXTRA_GLOBS):
+        print('提示：未找到演示录屏，doc 包仅含文档与 PPT；录好后再重跑本脚本即可。')
 
 
 if __name__ == '__main__':
