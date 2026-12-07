@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <title>孔雀牡丹会景 · 主视觉</title>
+  
+  <rect x="0" y="0" width="1200" height="900" fill="#FDFBF5"/>
+  <rect x="16" y="16" width="1168" height="868" fill="none" stroke="#AE7B31" stroke-width="1" opacity="0.55"/>
+  <rect x="24" y="24" width="1152" height="852" fill="none" stroke="#AE7B31" stroke-width="0.5" opacity="0.35"/>
+  <g transform="translate(-89.99999999999994 -67.49999999999996) scale(1.15)">
+    
+    <circle cx="750.0" cy="420.0" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="721.4" cy="508.2" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="646.4" cy="562.7" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="553.6" cy="562.7" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="478.6" cy="508.2" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="450.0" cy="420.0" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="478.6" cy="331.8" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="553.6" cy="277.3" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="646.4" cy="277.3" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="721.4" cy="331.8" r="102.0" fill="#2F666D" opacity="0.12"/>
+    <circle cx="600" cy="420" r="150" fill="none" stroke="#2F666D" stroke-width="1.2" opacity="0.5"/>
+    <circle cx="600" cy="420" r="96" fill="none" stroke="#AE7B31" stroke-width="0.8" opacity="0.6"/>
+    <circle cx="695.0" cy="420.0" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="667.2" cy="487.2" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="600.0" cy="515.0" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="532.8" cy="487.2" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="505.0" cy="420.0" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="532.8" cy="352.8" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="600.0" cy="325.0" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="667.2" cy="352.8" r="64.6" fill="#B93B28" opacity="0.18"/>
+    <path d="M540 460 q60 -110 120 0 q-60 60 -120 0Z" fill="#B93B28" opacity="0.14"/>
+  </g>
+
+</svg>

@@ -1,0 +1,71 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "拾遗 · 广绣",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/gallery/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "展馆"
+      }
+    },
+    {
+      "path": "pages/timeline/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "时间轴"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的"
+      }
+    },
+    {
+      "path": "pages/detail/index",
+      "style": {
+        "navigationBarTitleText": "展品详情"
+      }
+    },
+    {
+      "path": "pages/craft/index",
+      "style": {
+        "navigationBarTitleText": "工序"
+      }
+    },
+    {
+      "path": "pages/guide/index",
+      "style": {
+        "navigationBarTitleText": "听讲解"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "拾遗 · 广绣数字馆",
+    "navigationBarBackgroundColor": "#FDFBF5",
+    "backgroundColor": "#FDFBF5",
+    "backgroundColorTop": "#FDFBF5",
+    "backgroundColorBottom": "#FDFBF5"
+  },
+  "tabBar": {
+    "color": "#7C756A",
+    "selectedColor": "#B93B28",
+    "backgroundColor": "#FDFBF5",
+    "borderStyle": "white",
+    "fontSize": "12px",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页" },
+      { "pagePath": "pages/gallery/index", "text": "展馆" },
+      { "pagePath": "pages/timeline/index", "text": "时间轴" },
+      { "pagePath": "pages/mine/index", "text": "我的" }
+    ]
+  }
+}

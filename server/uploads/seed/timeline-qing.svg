@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <title>清 · 绣坊成行</title>
+  
+  <rect x="0" y="0" width="1200" height="800" fill="#FDFBF5"/>
+  <rect x="16" y="16" width="1168" height="768" fill="none" stroke="#AE7B31" stroke-width="1" opacity="0.55"/>
+  <rect x="24" y="24" width="1152" height="752" fill="none" stroke="#AE7B31" stroke-width="0.5" opacity="0.35"/>
+  <g transform="translate(0 0) scale(1)">
+    
+    <circle cx="750.0" cy="370.0" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="721.4" cy="458.2" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="646.4" cy="512.7" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="553.6" cy="512.7" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="478.6" cy="458.2" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="450.0" cy="370.0" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="478.6" cy="281.8" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="553.6" cy="227.3" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="646.4" cy="227.3" r="102.0" fill="#2F666D" opacity="0.12"/><circle cx="721.4" cy="281.8" r="102.0" fill="#2F666D" opacity="0.12"/>
+    <circle cx="600" cy="370" r="150" fill="none" stroke="#2F666D" stroke-width="1.2" opacity="0.5"/>
+    <circle cx="600" cy="370" r="96" fill="none" stroke="#AE7B31" stroke-width="0.8" opacity="0.6"/>
+    <circle cx="695.0" cy="370.0" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="667.2" cy="437.2" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="600.0" cy="465.0" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="532.8" cy="437.2" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="505.0" cy="370.0" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="532.8" cy="302.8" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="600.0" cy="275.0" r="64.6" fill="#B93B28" opacity="0.18"/><circle cx="667.2" cy="302.8" r="64.6" fill="#B93B28" opacity="0.18"/>
+    <path d="M540 410 q60 -110 120 0 q-60 60 -120 0Z" fill="#B93B28" opacity="0.14"/>
+  </g>
+
+</svg>
