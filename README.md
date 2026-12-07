@@ -24,7 +24,7 @@
 提交信息格式 `<type>(<scope>): <说明>`，`type ∈ feat / fix / docs / test / chore / refactor`，`scope ∈ server / admin / mobile / assets / docs`。
 例如：`feat(admin): 图集页接入授权字段`。两端共用的编码规范见 `.lingma/rules/project-rules.md`。
 
-当前版本：`v1.0.0`（2026-12-07）。
+当前版本：`v1.0.1`（2026-12-07：补 SPA 回退、按需引入、灵码规范与证据刷新）。
 
 ## 快速开始（后端）
 
