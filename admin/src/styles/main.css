@@ -1,0 +1,211 @@
+/* ---------- 设计 Token（与《需求与设计说明书》5.2 一致） ---------- */
+:root {
+  --paper-50: #fdfbf5;
+  --paper-100: #f8f2e4;
+  --paper-200: #efe5d1;
+  --paper-300: #dfd1b6;
+  --paper-400: #c4b295;
+  --paper-500: #a08b6c;
+  --paper-600: #7e6b50;
+  --paper-700: #5c4c38;
+  --paper-800: #3d3225;
+  --paper-900: #241d15;
+
+  --crimson-50: #fceeeb;
+  --crimson-100: #f7d6cf;
+  --crimson-200: #edada0;
+  --crimson-300: #e0836f;
+  --crimson-400: #ce5b45;
+  --crimson-500: #b93b28;
+  --crimson-600: #9c2e1f;
+  --crimson-700: #7c2317;
+
+  --peacock-50: #eaf2f3;
+  --peacock-100: #cde1e3;
+  --peacock-200: #a3c6ca;
+  --peacock-300: #74a6ac;
+  --peacock-400: #4c848b;
+  --peacock-500: #2f666d;
+  --peacock-600: #255256;
+  --peacock-700: #1b3e42;
+  --peacock-800: #132b2e;
+
+  --gold-100: #f3e2bd;
+  --gold-200: #e6c88c;
+  --gold-300: #d8ae60;
+  --gold-500: #ae7b31;
+  --gold-600: #8f6227;
+
+  --ink-900: #1b1814;
+  --ink-700: #4a443b;
+  --ink-500: #7c756a;
+  --ink-300: #b5aea2;
+  --ink-100: #e7e2d8;
+
+  --font-serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', STSong, serif;
+  --font-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', Consolas, 'Courier New', monospace;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --shadow-1: 0 1px 2px rgba(27, 24, 20, 0.06);
+  --shadow-2: 0 8px 24px rgba(27, 24, 20, 0.1);
+
+  /* ---------- Element Plus 覆盖 ---------- */
+  --el-color-primary: #b93b28;
+  --el-color-primary-light-3: #ce5b45;
+  --el-color-primary-light-5: #e0836f;
+  --el-color-primary-light-7: #edada0;
+  --el-color-primary-light-8: #f7d6cf;
+  --el-color-primary-light-9: #fceeeb;
+  --el-color-primary-dark-2: #9c2e1f;
+  --el-color-success: #4f7a55;
+  --el-color-warning: #b98a2e;
+  --el-color-danger: #9c2e1f;
+  --el-color-info: #2f666d;
+  --el-text-color-primary: #1b1814;
+  --el-text-color-regular: #4a443b;
+  --el-text-color-secondary: #7c756a;
+  --el-text-color-placeholder: #b5aea2;
+  --el-border-color: #e7e2d8;
+  --el-border-color-light: #efe9dc;
+  --el-border-color-lighter: #f2ede2;
+  --el-border-radius-base: 4px;
+  --el-border-radius-small: 2px;
+  --el-font-family: var(--font-sans);
+  --el-fill-color-light: #f8f2e4;
+  --el-fill-color-blank: #ffffff;
+  --el-box-shadow-light: 0 1px 2px rgba(27, 24, 20, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--ink-900);
+  background: var(--paper-50);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--crimson-500);
+  text-decoration: none;
+}
+
+/* 标题统一用宋体，制造「档案」气质 */
+h1,
+h2,
+h3,
+.serif {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+/* 页面通用 */
+.page {
+  padding: 24px 28px 40px;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 22px;
+  color: var(--ink-900);
+}
+
+.page-desc {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--ink-500);
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid var(--ink-100);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-1);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--ink-100);
+}
+
+.toolbar .spacer {
+  flex: 1;
+}
+
+.table-wrap {
+  padding: 4px 18px 18px;
+}
+
+.pager {
+  display: flex;
+  justify-content: flex-end;
+  padding: 16px 0 0;
+}
+
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 34px;
+  height: 22px;
+  padding: 0 8px;
+  border: 1px solid var(--crimson-500);
+  border-radius: var(--radius-sm);
+  color: var(--crimson-500);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.muted {
+  color: var(--ink-500);
+  font-size: 12px;
+}
+
+.el-table th.el-table__cell {
+  background: var(--paper-100) !important;
+  color: var(--ink-700);
+  font-weight: 500;
+}
+
+.el-table {
+  --el-table-border-color: var(--ink-100);
+  --el-table-row-hover-bg-color: var(--paper-100);
+}
+
+.el-dialog {
+  border-radius: var(--radius-md);
+}
+
+.el-dialog__title {
+  font-family: var(--font-serif);
+  font-weight: 600;
+}
