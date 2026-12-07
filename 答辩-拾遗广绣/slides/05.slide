@@ -1,0 +1,43 @@
+<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>04　架构</Text>
+    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>两端一服务，分层到能替换</Text>
+    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 196, width: 1160, flexDirection: 'column' }}>
+    <Box style={{ flexDirection: 'row', alignItems: 'center', border: '1px solid #E7E2D8', background: '#FFFFFF', padding: '22px 26px', gap: 28 }}>
+      <Text style={{ fontSize: 26, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', width: 96 }}>前端</Text>
+      <Text style={{ fontSize: 19, color: '#1A1A1A' }}>uni-app H5（公众端）　·　Vue 3 + Element Plus（管理端）</Text>
+    </Box>
+
+    <Text style={{ fontSize: 16, color: '#C9A961', textAlign: 'center', marginTop: 8, marginBottom: 8 }}>↓　HTTP / JSON　↓</Text>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'center', border: '1px solid #B93B28', background: '#FCEFEC', padding: '22px 26px', gap: 28 }}>
+      <Text style={{ fontSize: 26, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', width: 96 }}>接口</Text>
+      <Text style={{ fontSize: 19, color: '#1A1A1A' }}>routes → controllers → services → dao　（统一响应体 / 错误码 / 限流 / 上传白名单）</Text>
+    </Box>
+
+    <Text style={{ fontSize: 16, color: '#C9A961', textAlign: 'center', marginTop: 8, marginBottom: 8 }}>↓　Knex 参数绑定　↓</Text>
+
+    <Box style={{ flexDirection: 'row', alignItems: 'center', border: '1px solid #E7E2D8', background: '#FFFFFF', padding: '22px 26px', gap: 28 }}>
+      <Text style={{ fontSize: 26, fontFamily: 'SimSun', fontWeight: 'bold', color: '#AE7B31', width: 96 }}>数据</Text>
+      <Text style={{ fontSize: 19, color: '#1A1A1A' }}>Knex 迁移与种子（可回滚）　→　MySQL 8.4 · utf8mb4 · 10 张表</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 566, width: 1160, flexDirection: 'row', gap: 60 }}>
+    <Box style={{ flexDirection: 'column', width: 520 }}>
+      <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>为什么坚持分层</Text>
+      <Text style={{ fontSize: 16, color: '#4A443B', marginTop: 8, lineHeight: 1.7 }}>
+        controller 只取参数与封响应，service 承担规则，dao 只管取数。AI 生成的模块可逐个替换而不牵连全站。
+      </Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 520 }}>
+      <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>为什么用 Knex</Text>
+      <Text style={{ fontSize: 16, color: '#4A443B', marginTop: 8, lineHeight: 1.7 }}>
+        参数绑定天然防注入，迁移可回滚；一条 reset 命令把库恢复到种子状态，答辩演示不怕数据被改乱。
+      </Text>
+    </Box>
+  </Box>
+</Slide>

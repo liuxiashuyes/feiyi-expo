@@ -1,0 +1,168 @@
+{
+  "base": "http://localhost:3000",
+  "ranAt": "2026-12-07T03:51:19.659Z",
+  "total": 33,
+  "passed": 33,
+  "failed": 0,
+  "results": [
+    {
+      "name": "健康检查：数据库连通",
+      "pass": true,
+      "detail": "client=mysql2"
+    },
+    {
+      "name": "登录：错误密码返回 40101",
+      "pass": true,
+      "detail": "账号或密码不正确"
+    },
+    {
+      "name": "登录：不存在账号文案与密码错误一致（防账号枚举）",
+      "pass": true,
+      "detail": "账号或密码不正确"
+    },
+    {
+      "name": "登录：管理员登录成功并返回 token",
+      "pass": true,
+      "detail": "role=admin"
+    },
+    {
+      "name": "鉴权：/auth/me 返回当前用户",
+      "pass": true
+    },
+    {
+      "name": "鉴权：无 token 访问管理端返回 40101",
+      "pass": true,
+      "detail": "缺少访问令牌"
+    },
+    {
+      "name": "分页：pageSize=999 被钳制为 50",
+      "pass": true,
+      "detail": "实际 50"
+    },
+    {
+      "name": "分页：page=0 归一为 1、pageSize=0 归一为 10",
+      "pass": true
+    },
+    {
+      "name": "公开：项目详情包含图集/时间轴/工序/传承人",
+      "pass": true,
+      "detail": "media=6 timeline=8 craft=8 inheritors=3"
+    },
+    {
+      "name": "公开：项目编号与批次正确",
+      "pass": true,
+      "detail": "Ⅶ-20 / 第一批（2006）"
+    },
+    {
+      "name": "公开：时间轴按年代升序",
+      "pass": true,
+      "detail": "唐 805 前后 → 宋"
+    },
+    {
+      "name": "公开：讲解稿列表可查",
+      "pass": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "公开：讲解稿字幕被解析为数组",
+      "pass": true,
+      "detail": "字幕条数=6"
+    },
+    {
+      "name": "留言：含 script 标签可提交但默认待审",
+      "pass": true,
+      "detail": "id=24 status=pending"
+    },
+    {
+      "name": "留言：公开列表不含未审核内容与联系方式",
+      "pass": true,
+      "detail": "公开条数=2"
+    },
+    {
+      "name": "留言：敏感词被拒收 40001",
+      "pass": true,
+      "detail": "留言包含不当内容，请修改后重试"
+    },
+    {
+      "name": "注入：OR 注入串不改变结果集且不报错",
+      "pass": true,
+      "detail": "返回 0 条"
+    },
+    {
+      "name": "注入：堆叠语句未破坏表结构",
+      "pass": true,
+      "detail": "users 表仍可读，2 条"
+    },
+    {
+      "name": "越权：editor 访问账号管理返回 40301",
+      "pass": true,
+      "detail": "当前账号无权访问该资源"
+    },
+    {
+      "name": "越权：editor 仍可访问内容管理",
+      "pass": true
+    },
+    {
+      "name": "管理：新建草稿项目成功",
+      "pass": true,
+      "detail": "id=3"
+    },
+    {
+      "name": "管理：slug 冲突返回 40901",
+      "pass": true,
+      "detail": "访问标识已被占用"
+    },
+    {
+      "name": "校验：空名称/非法 slug 返回 40001",
+      "pass": true,
+      "detail": "项目名称不能为空"
+    },
+    {
+      "name": "管理：更新项目成功",
+      "pass": true
+    },
+    {
+      "name": "管理：软删除后列表不可见",
+      "pass": true,
+      "detail": "剩余 0"
+    },
+    {
+      "name": "管理：待审留言可查且联系方式脱敏",
+      "pass": true,
+      "detail": "contact=138******99"
+    },
+    {
+      "name": "管理：审核通过后状态变更",
+      "pass": true
+    },
+    {
+      "name": "统计：指标卡返回完整字段",
+      "pass": true,
+      "detail": "{\"items\":1,\"publishedItems\":1,\"media\":6,\"articles\":3,\"inheritors\":3,\"messages\":4,\"pendingMessages\":1,\"aiAssets\":6,\"unlicensedAssets\":0}"
+    },
+    {
+      "name": "统计：趋势返回 7 个日期桶",
+      "pass": true
+    },
+    {
+      "name": "上传：合法 PNG 上传成功并返回 URL",
+      "pass": true,
+      "detail": "/uploads/202612/1796615479617-43529421662e.png"
+    },
+    {
+      "name": "上传：.php 被白名单拒绝",
+      "pass": true,
+      "detail": "不支持的文件类型，仅允许 .jpg / .jpeg / .png / .webp / .gif"
+    },
+    {
+      "name": "异常：未知路由返回 40401 而非 HTML",
+      "pass": true,
+      "detail": "接口不存在：GET /api/public/not-exist"
+    },
+    {
+      "name": "限流：连续提交触发 42901",
+      "pass": true,
+      "detail": "请求过于频繁，请稍后再试"
+    }
+  ]
+}

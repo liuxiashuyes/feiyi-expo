@@ -1,0 +1,18 @@
+{
+  "name": "feiyi-expo",
+  "version": "1.0.0",
+  "description": "非遗文化数字化展览（课程综合大作业）。以**粤绣（广绣）**为内容主体：PC 管理端负责内容生产与审核，移动端 H5 负责公众观展，Express 提供接口，MySQL 存储。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

@@ -1,0 +1,43 @@
+<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>05　移动端</Text>
+    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>七个页面，一条观展动线</Text>
+    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 186, width: 200, height: 434 }}>
+    <Image src="assets/m_home.png" style={{ width: 200, height: 434, border: '1px solid #E7E2D8' }} />
+  </Box>
+  <Text style={{ position: 'absolute', left: 60, top: 630, width: 200, fontSize: 14, color: '#6B6357' }}>首页 · 卷轴开场</Text>
+
+  <Box style={{ position: 'absolute', left: 286, top: 260, width: 166, height: 360 }}>
+    <Image src="assets/m_gallery.png" style={{ width: 166, height: 360, border: '1px solid #E7E2D8' }} />
+  </Box>
+  <Text style={{ position: 'absolute', left: 286, top: 630, width: 166, fontSize: 14, color: '#6B6357' }}>展馆 · 图集</Text>
+
+  <Box style={{ position: 'absolute', left: 478, top: 260, width: 166, height: 360 }}>
+    <Image src="assets/m_guide.png" style={{ width: 166, height: 360, border: '1px solid #E7E2D8' }} />
+  </Box>
+  <Text style={{ position: 'absolute', left: 478, top: 630, width: 166, fontSize: 14, color: '#6B6357' }}>讲解 · 立绘与字幕</Text>
+
+  <Box style={{ position: 'absolute', left: 700, top: 190, width: 520, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>讲解不是「放个播放器」</Text>
+    <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 10, lineHeight: 1.85 }}>
+      语音逐句合成、逐句测长，字幕与音频按句对齐；拖动进度到第 3 句，高亮一定落在第 3 句上。
+    </Text>
+
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2, marginTop: 30 }}>没有音频时不假装</Text>
+    <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 10, lineHeight: 1.85 }}>
+      无音轨时进入「字幕预览模式」，页面顶部明确标注，按字幕节奏推进——可以验证交互，但不冒充真实配音。
+    </Text>
+
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2, marginTop: 30 }}>横向时间轴</Text>
+    <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 10, lineHeight: 1.85 }}>
+      八个年代节点横向铺开，点节点在下方展开事件卡；从唐代尺绢绣经到 2006 年列入名录。
+    </Text>
+
+    <Box style={{ marginTop: 34, padding: 18, background: '#F8F2E4' }}>
+      <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.7 }}>首页主视觉与图集均为 AIGC 生成，页面带「AI 生成 · 示意」角标。</Text>
+    </Box>
+  </Box>
+</Slide>

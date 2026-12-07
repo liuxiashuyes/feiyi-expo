@@ -1,0 +1,61 @@
+<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>07　素材与合规</Text>
+    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>AI 用了多少，就标多少</Text>
+    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 190, flexDirection: 'row', gap: 44 }}>
+    <Box style={{ flexDirection: 'column', width: 210 }}>
+      <Text style={{ fontSize: 62, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.05 }}>6</Text>
+      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 8 }}>张 AIGC 图像</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 210 }}>
+      <Text style={{ fontSize: 62, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.05 }}>90%</Text>
+      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 8 }}>素材压缩比（16MB → 1.6MB）</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 210 }}>
+      <Text style={{ fontSize: 62, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', lineHeight: 1.05 }}>43s</Text>
+      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 8 }}>TTS 讲解语音 · 6 句</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 240 }}>
+      <Text style={{ fontSize: 62, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1.05 }}>8/8</Text>
+      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 8 }}>合规检查通过</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 640, top: 196, width: 1, height: 400, background: '#E7E2D8' }} />
+
+  <Box style={{ position: 'absolute', left: 60, top: 356, width: 530, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>三层标识，缺一不可</Text>
+
+    <Box style={{ flexDirection: 'row', marginTop: 22, paddingBottom: 18, borderBottom: '1px solid #E7E2D8', gap: 18 }}>
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#B93B28', width: 56 }}>图内</Text>
+      <Text style={{ fontSize: 17, color: '#4A443B', width: 430, lineHeight: 1.6 }}>ImageGen 自带「AI生成」水印，无法被页面样式去掉</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', marginTop: 18, paddingBottom: 18, borderBottom: '1px solid #E7E2D8', gap: 18 }}>
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#B93B28', width: 56 }}>数据</Text>
+      <Text style={{ fontSize: 17, color: '#4A443B', width: 430, lineHeight: 1.6 }}>ai_generated / license_type / license_note 三个字段可筛选</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', marginTop: 18, gap: 18 }}>
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#B93B28', width: 56 }}>界面</Text>
+      <Text style={{ fontSize: 17, color: '#4A443B', width: 430, lineHeight: 1.6 }}>首页、图集、详情、讲解立绘四处可见角标</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 700, top: 356, width: 520, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>一条主动的边界</Text>
+    <Text style={{ fontSize: 17, color: '#4A443B', marginTop: 14, lineHeight: 1.85 }}>
+      陈少芳、许炽光、伍洁仪是具名的真实传承人。用 AIGC 生成面孔去对应真名，属于伪造肖像——所以他们的头像仍是占位图。
+    </Text>
+    <Text style={{ fontSize: 17, color: '#4A443B', marginTop: 14, lineHeight: 1.85 }}>
+      数据结构、编号、简介都在，拿到授权照片即可替换 avatar_url。宁可留白，也不拿生成脸冒充真人。
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, bottom: 30, width: 1160 }}>
+    <Text style={{ fontSize: 14, color: '#6B6357' }}>
+      TTS 说明：系统语音合成（Microsoft Huihui），不是生成式模型——页面如实标注为「系统 TTS」，不写「AI 配音」。
+    </Text>
+  </Box>
+</Slide>

@@ -1,0 +1,37 @@
+<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ position: 'absolute', left: 120, top: 150, width: 4, height: 250, background: '#B93B28' }} />
+
+  <Box style={{ position: 'absolute', left: 164, top: 140, width: 900, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 5 }}>09　取舍</Text>
+    <Text style={{ fontSize: 54, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', lineHeight: 1.35, marginTop: 20 }}>
+      先把能跑的做完，<br />再谈能讲多好。
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 164, top: 430, width: 900, height: 1, background: '#C9A961' }} />
+
+  <Box style={{ position: 'absolute', left: 164, top: 456, width: 900, flexDirection: 'row', gap: 46 }}>
+    <Box style={{ flexDirection: 'column', width: 260 }}>
+      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1A1A1A' }}>不做 3D 数字人</Text>
+      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6, lineHeight: 1.65 }}>单机环境不可控，观众会盯着技术看，而不是看绣。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 260 }}>
+      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1A1A1A' }}>不生成传承人的脸</Text>
+      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6, lineHeight: 1.65 }}>具名真人不可伪造，宁可留白。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 260 }}>
+      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1A1A1A' }}>不追功能数量</Text>
+      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6, lineHeight: 1.65 }}>22 项功能里 P2 默认不做，先把闭环跑通。</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 164, bottom: 84, width: 900, flexDirection: 'column' }}>
+    <Text style={{ fontSize: 18, fontFamily: 'SimSun', color: '#B93B28' }}>最大的不足：内容量。6 张图、8 个节点撑得起演示，撑不起「数字馆」。</Text>
+    <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 10 }}>技术骨架已可扩展，缺的是持续的内容生产——这恰恰是非遗数字化的真实难点。</Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', right: 120, bottom: 56, flexDirection: 'column', alignItems: 'flex-end' }}>
+    <Text style={{ fontSize: 14, color: '#1A1A1A' }}>拾遗 · 广绣数字馆</Text>
+    <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6 }}>2026.12　答辩</Text>
+  </Box>
+</Slide>

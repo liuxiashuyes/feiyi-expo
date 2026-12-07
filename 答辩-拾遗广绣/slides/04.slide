@@ -1,0 +1,54 @@
+<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
+  <Box style={{ flexDirection: 'column' }}>
+    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>03　视觉</Text>
+    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>颜色来自技艺本身，不是「国风滤镜」</Text>
+    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
+
+    <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 22, lineHeight: 1.85, width: 1090 }}>
+      广绣设色本就分「威彩」（饱满浓烈）与「淡彩」（三间色为主调）。这组对立被直接做成站点双主题：淡彩用于档案与后台，威彩用于沉浸观展。
+    </Text>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 300, flexDirection: 'row', gap: 26 }}>
+    <Box style={{ flexDirection: 'column', width: 206 }}>
+      <Box style={{ width: 206, height: 118, background: '#FDFBF5', border: '1px solid #E7E2D8' }} />
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>素绢</Text>
+      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#FDFBF5　底色</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 206 }}>
+      <Box style={{ width: 206, height: 118, background: '#B93B28' }} />
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>绛红</Text>
+      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#B93B28　主色 · 点睛</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 206 }}>
+      <Box style={{ width: 206, height: 118, background: '#2F666D' }} />
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>孔雀蓝</Text>
+      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#2F666D　辅色 · 结构</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 206 }}>
+      <Box style={{ width: 206, height: 118, background: '#AE7B31' }} />
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>旧金</Text>
+      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#AE7B31　点缀 · 金线</Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 206 }}>
+      <Box style={{ width: 206, height: 118, background: '#1B1814' }} />
+      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>墨</Text>
+      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#1B1814　正文</Text>
+    </Box>
+  </Box>
+
+  <Box style={{ position: 'absolute', left: 60, top: 520, width: 1160, flexDirection: 'row', gap: 40 }}>
+    <Box style={{ flexDirection: 'column', width: 540 }}>
+      <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>克制原则</Text>
+      <Text style={{ fontSize: 17, color: '#4A443B', marginTop: 10, lineHeight: 1.75 }}>
+        绛红只做点睛，面积不超过 10%；旧金对比度仅 3.1:1，只走金线与编号，不承载正文。
+      </Text>
+    </Box>
+    <Box style={{ flexDirection: 'column', width: 540 }}>
+      <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>这就是「威彩 / 淡彩」</Text>
+      <Text style={{ fontSize: 17, color: '#4A443B', marginTop: 10, lineHeight: 1.75 }}>
+        结构层次靠孔雀蓝与素绢撑起，避免落入「红配金」的廉价感——配色是从技艺里读出来的，不是套模板。
+      </Text>
+    </Box>
+  </Box>
+</Slide>
