@@ -183,9 +183,13 @@ def main():
     ppt_src = os.path.join(ROOT, '答辩-拾遗广绣', '答辩-拾遗广绣.pptx')
     ppt_dst = os.path.join(OUT, '答辩PPT-拾遗广绣.pptx')
     if os.path.exists(ppt_src):
-        shutil.copy2(ppt_src, ppt_dst)
-        print('  ->', os.path.basename(ppt_dst),
-              round(os.path.getsize(ppt_dst) / 1048576, 1), 'MB')
+        try:
+            shutil.copy2(ppt_src, ppt_dst)
+        except PermissionError:
+            print('  !! PPT 正被占用，沿用目录中已有的一份')
+        if os.path.exists(ppt_dst):
+            print('  ->', os.path.basename(ppt_dst),
+                  round(os.path.getsize(ppt_dst) / 1048576, 1), 'MB')
 
     print('[4/5] 打包 doc.zip')
     doc_zip = os.path.join(OUT, f'{stem}-doc.zip')
