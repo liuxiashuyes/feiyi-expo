@@ -3,7 +3,10 @@ import vue from '@vitejs/plugin-vue';
 import Components from 'unplugin-vue-components/vite';
 import { ElementPlusResolver } from 'unplugin-vue-components/resolvers';
 
-export default defineConfig({
+// base 只作用于「构建 + 预览」：部署时挂在 /admin/ 下，开发态仍在根路径
+// 否则 preview 仍以 / 为 base，产物里的 /admin/assets/* 会全部 404（白屏）
+export default defineConfig(({ mode }) => ({
+  base: mode === 'production' ? '/admin/' : '/',
   plugins: [
     vue(),
     // 按需注册 Element Plus 组件：模板里用到哪个才打包哪个
@@ -41,4 +44,4 @@ export default defineConfig({
       },
     },
   },
-});
+}));
