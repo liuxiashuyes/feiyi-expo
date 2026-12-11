@@ -1,0 +1,79 @@
+{
+ "fps": 30,
+ "duration": 57.546,
+ "voice": "zh-CN-XiaoxiaoNeural",
+ "audio": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\voice.mp3",
+ "lines": [
+  {
+   "idx": 0,
+   "text": "你好，我是拾遗数字馆的讲解员阿绣。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line01.mp3",
+   "start": 0.0,
+   "end": 3.864
+  },
+  {
+   "idx": 1,
+   "text": "今天，我想带你走近以丝线作画的岭南技艺，广绣。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line02.mp3",
+   "start": 4.284,
+   "end": 10.02
+  },
+  {
+   "idx": 2,
+   "text": "广绣与潮绣合称粤绣，同列中国四大名绣。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line03.mp3",
+   "start": 10.44,
+   "end": 15.384
+  },
+  {
+   "idx": 3,
+   "text": "它以真丝绒绣、金银线绣、线绣、珠绣四类材料，承载花鸟与人物题材。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line04.mp3",
+   "start": 15.804,
+   "end": 23.58
+  },
+  {
+   "idx": 4,
+   "text": "所谓钉、垫、拼、缀、铺，是把一根丝线，拆成更细的丝缕。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line05.mp3",
+   "start": 24.0,
+   "end": 30.84
+  },
+  {
+   "idx": 5,
+   "text": "孔雀尾羽的光泽，不靠颜料，靠丝线的反光角度。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line06.mp3",
+   "start": 31.26,
+   "end": 36.468
+  },
+  {
+   "idx": 6,
+   "text": "设色分威彩与淡彩，威彩浓烈，淡彩清雅。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line07.mp3",
+   "start": 36.888,
+   "end": 42.096
+  },
+  {
+   "idx": 7,
+   "text": "看一幅广绣，先看设色，再看针步，最后看丝理是否顺。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line08.mp3",
+   "start": 42.516,
+   "end": 48.732
+  },
+  {
+   "idx": 8,
+   "text": "愿你在这里，看见一根丝线，如何留住岭南的光。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line09.mp3",
+   "start": 49.152,
+   "end": 54.216
+  },
+  {
+   "idx": 9,
+   "text": "我是阿绣，我们展厅见。",
+   "file": "E:\\前端工程文件\\大作业\\feiyi-expo\\assets\\dh\\line10.mp3",
+   "start": 54.636,
+   "end": 57.42
+  }
+ ],
+ "frames": 1726
+}

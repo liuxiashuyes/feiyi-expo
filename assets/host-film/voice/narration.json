@@ -1,0 +1,42 @@
+[
+ {
+  "i": 0,
+  "text": "欢迎来到拾遗广绣数字馆，我是阿绣。",
+  "file": "assets/host-film/voice\\n1.wav",
+  "dur": 3.392,
+  "start": 0.45,
+  "end": 3.842
+ },
+ {
+  "i": 1,
+  "text": "我身后的绣片，是广绣的样子。",
+  "file": "assets/host-film/voice\\n2.wav",
+  "dur": 2.784,
+  "start": 5.617,
+  "end": 8.401
+ },
+ {
+  "i": 2,
+  "text": "孔雀尾羽的光泽，靠丝线的反光角度。",
+  "file": "assets/host-film/voice\\n3.wav",
+  "dur": 3.279,
+  "start": 10.784,
+  "end": 14.063
+ },
+ {
+  "i": 3,
+  "text": "钉、垫、拼、缀、铺，一种针法一道光。",
+  "file": "assets/host-film/voice\\n4.wav",
+  "dur": 4.362,
+  "start": 15.951,
+  "end": 20.313
+ },
+ {
+  "i": 4,
+  "text": "慢慢看，一根丝线也能留住岭南的光。",
+  "file": "assets/host-film/voice\\n5.wav",
+  "dur": 3.224,
+  "start": 21.118,
+  "end": 24.342
+ }
+]
