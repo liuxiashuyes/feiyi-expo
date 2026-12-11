@@ -1,55 +1,55 @@
-<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>02　范围</Text>
-    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>做一条完整闭环，不做能力之外的承诺</Text>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
-  </Box>
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>02 / 判断</Text>
+  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>数字馆不是图库：四条线，各解一类问题</Text>
+  <Box style={{ width: 1160, height: 1, background: '#C9A961', opacity: 0.5, marginTop: 14 }} />
 
-  <Box style={{ position: 'absolute', left: 640, top: 196, width: 1, height: 368, background: '#E7E2D8' }} />
+  <Box style={{ flexDirection: 'row', marginTop: 32, gap: 52, flex: 1 }}>
+    <Box style={{ width: 350, flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'column', gap: 16 }}>
+        <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.75 }}>
+          静态图片只能记录「结果」：绣成什么样。它记录不了过程——针法怎么走、丝理怎么反光、一件绣片经过多少道手。
+        </Text>
+        <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.75 }}>
+          所以把信息拆成四条线，一条线只解一类问题，谁也不替谁。
+        </Text>
+      </Box>
+      <Box style={{ background: '#F8F2E4', borderLeft: '3px solid #B93B28', padding: '16px 18px' }}>
+        <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.6 }}>
+          四条线的顺序本身就是参观动线：先看图，再看时，然后听人讲，最后看工艺怎么做。
+        </Text>
+      </Box>
+    </Box>
 
-  <Box style={{ position: 'absolute', left: 60, top: 196, width: 496, flexDirection: 'column' }}>
-    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#B93B28', letterSpacing: 2 }}>在范围内</Text>
-    <Box style={{ flexDirection: 'row', marginTop: 30, gap: 16 }}>
-      <Text style={{ fontSize: 18, fontFamily: 'SimSun', color: '#AE7B31', width: 26 }}>01</Text>
-      <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.6, width: 440 }}>内容后台 → 公众浏览的完整闭环</Text>
-    </Box>
-    <Box style={{ flexDirection: 'row', marginTop: 26, gap: 16 }}>
-      <Text style={{ fontSize: 18, fontFamily: 'SimSun', color: '#AE7B31', width: 26 }}>02</Text>
-      <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.6, width: 440 }}>图集、时间轴、八道工序、讲解四条叙事线</Text>
-    </Box>
-    <Box style={{ flexDirection: 'row', marginTop: 26, gap: 16 }}>
-      <Text style={{ fontSize: 18, fontFamily: 'SimSun', color: '#AE7B31', width: 26 }}>03</Text>
-      <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.6, width: 440 }}>素材授权与 AI 标识可追溯到每一张图</Text>
-    </Box>
-    <Box style={{ flexDirection: 'row', marginTop: 26, gap: 16 }}>
-      <Text style={{ fontSize: 18, fontFamily: 'SimSun', color: '#AE7B31', width: 26 }}>04</Text>
-      <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.6, width: 440 }}>接口自测与合规检查留证，可现场复现</Text>
+    <Box style={{ flex: 1, flexDirection: 'column' }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingBottom: 20, borderBottom: '1px solid #E7E2D8' }}>
+        <Text style={{ width: 120, fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.4 }}>图集</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.5 }}>30 余张绣品图，每张能回答三个问题</Text>
+          <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.5 }}>谁做的 · AI 参与了多少 · 凭什么可以用，卡片上直接标</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingTop: 20, paddingBottom: 20, borderBottom: '1px solid #E7E2D8' }}>
+        <Text style={{ width: 120, fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.4 }}>时间轴</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.5 }}>唐至当代 8 个节点，横向一条轴铺开</Text>
+          <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.5 }}>「唐 805」「清 乾隆」这类文本年代也能排，不强行转成数字</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingTop: 20, paddingBottom: 20, borderBottom: '1px solid #E7E2D8' }}>
+        <Text style={{ width: 120, fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.4 }}>讲解</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.5 }}>半分钟，跟讲解员走完一整座馆</Text>
+          <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.5 }}>五句旁白配五段镜头，字幕逐句对上，拖进度条也不会错行</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingTop: 20 }}>
+        <Text style={{ width: 120, fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.4 }}>工序</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 8 }}>
+          <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.5 }}>八道工序，一道一张图一句要点</Text>
+          <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.5 }}>图稿、上绷、配线、劈丝、绣制、整理、装裱、验收</Text>
+        </Box>
+      </Box>
     </Box>
   </Box>
-
-  <Box style={{ position: 'absolute', left: 700, top: 196, width: 520, flexDirection: 'column' }}>
-    <Text style={{ fontSize: 20, fontWeight: 'bold', color: '#6B6357', letterSpacing: 2 }}>主动不做</Text>
-    <Box style={{ flexDirection: 'row', marginTop: 30, gap: 16 }}>
-      <Text style={{ fontSize: 18, color: '#C9A961', width: 26 }}>—</Text>
-      <Text style={{ fontSize: 19, color: '#6B6357', lineHeight: 1.6, width: 460 }}>3D 虚拟人：单机环境不可控，反而让观众盯着技术看</Text>
-    </Box>
-    <Box style={{ flexDirection: 'row', marginTop: 26, gap: 16 }}>
-      <Text style={{ fontSize: 18, color: '#C9A961', width: 26 }}>—</Text>
-      <Text style={{ fontSize: 19, color: '#6B6357', lineHeight: 1.6, width: 460 }}>在线交易与支付：与「展览」定位无关</Text>
-    </Box>
-    <Box style={{ flexDirection: 'row', marginTop: 26, gap: 16 }}>
-      <Text style={{ fontSize: 18, color: '#C9A961', width: 26 }}>—</Text>
-      <Text style={{ fontSize: 19, color: '#6B6357', lineHeight: 1.6, width: 460 }}>多馆并行运营：数据结构预留，界面不做</Text>
-    </Box>
-    <Box style={{ marginTop: 34, padding: 18, background: '#F8F2E4', flexDirection: 'column' }}>
-      <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>取舍标准</Text>
-      <Text style={{ fontSize: 17, color: '#4A443B', marginTop: 8, lineHeight: 1.75 }}>
-        凡是单机环境无法稳定演示、或需要持续运营投入的功能，都不进这一版。
-      </Text>
-    </Box>
-  </Box>
-
-  <Box style={{ position: 'absolute', left: 60, bottom: 30, width: 1160 }}>
-    <Text style={{ fontSize: 18, fontFamily: 'SimSun', color: '#1A1A1A' }}>先把「能跑、能查、能解释」做扎实，再谈扩展。</Text>
-  </Box>
+  <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right' }}>03</Text>
 </Slide>

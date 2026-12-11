@@ -1,37 +1,60 @@
-<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ position: 'absolute', left: 120, top: 150, width: 4, height: 250, background: '#B93B28' }} />
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>09 / 证据</Text>
+  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>每个结论背后，都有一条能重跑的脚本</Text>
+  <Box style={{ width: 1160, height: 1, background: '#C9A961', opacity: 0.5, marginTop: 14 }} />
 
-  <Box style={{ position: 'absolute', left: 164, top: 140, width: 900, flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 5 }}>09　取舍</Text>
-    <Text style={{ fontSize: 54, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', lineHeight: 1.35, marginTop: 20 }}>
-      先把能跑的做完，<br />再谈能讲多好。
+  <Box style={{ flexDirection: 'row', marginTop: 34, gap: 56, flex: 1 }}>
+    <Box style={{ width: 420, flexDirection: 'column', justifyContent: 'center', gap: 14 }}>
+      <Text style={{ fontSize: 15, color: '#B93B28', letterSpacing: 1 }}>接口自测用例</Text>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 8 }}>
+        <Text style={{ fontSize: 96, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 0.95 }}>33</Text>
+        <Text style={{ fontSize: 18, color: '#6B6357', lineHeight: 1.3 }}>条，全部通过</Text>
+      </Box>
+      <Text style={{ fontSize: 16, color: '#6B6357', lineHeight: 1.65 }}>
+        SQL 注入、越权访问、分页钳制、上传白名单、限流、字段脱敏——六项检查都在这一份用例里，跑一次出一次结论。
+      </Text>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'row', gap: 44 }}>
+        <Box style={{ flexDirection: 'column', gap: 6 }}>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4 }}>
+            <Text style={{ fontSize: 54, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1 }}>8</Text>
+            <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.2 }}>项</Text>
+          </Box>
+          <Text style={{ fontSize: 16, color: '#1A1A1A' }}>合规检查全过</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>版权 / 肖像 / AI 标识 / 隐私</Text>
+        </Box>
+        <Box style={{ flexDirection: 'column', gap: 6 }}>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4 }}>
+            <Text style={{ fontSize: 54, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1 }}>17</Text>
+            <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.2 }}>页</Text>
+          </Box>
+          <Text style={{ fontSize: 16, color: '#1A1A1A' }}>页面巡检覆盖</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>管理端 10 页、移动端 7 页</Text>
+        </Box>
+        <Box style={{ flexDirection: 'column', gap: 6 }}>
+          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4 }}>
+            <Text style={{ fontSize: 54, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1 }}>0</Text>
+            <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.2 }}>条</Text>
+          </Box>
+          <Text style={{ fontSize: 16, color: '#1A1A1A' }}>控制台报错</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>截图与日志逐页存档</Text>
+        </Box>
+      </Box>
+
+      <Box style={{ flexDirection: 'column', gap: 8, paddingTop: 20, borderTop: '1px solid #E7E2D8' }}>
+        <Text style={{ fontSize: 16, color: '#1A1A1A', lineHeight: 1.7 }}>
+          三端构建一次通过：管理端、移动端 H5、后端服务分别产出可部署产物；接口、合规、页面三类证据都落到「截图 + JSON」文件，答辩现场可以现场复跑。
+        </Text>
+      </Box>
+    </Box>
+  </Box>
+
+  <Box style={{ background: '#F8F2E4', borderLeft: '3px solid #B93B28', padding: '14px 18px' }}>
+    <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.6 }}>
+      不是我测过了，是给你脚本，你自己跑一遍也是这个结果。
     </Text>
   </Box>
-
-  <Box style={{ position: 'absolute', left: 164, top: 430, width: 900, height: 1, background: '#C9A961' }} />
-
-  <Box style={{ position: 'absolute', left: 164, top: 456, width: 900, flexDirection: 'row', gap: 46 }}>
-    <Box style={{ flexDirection: 'column', width: 260 }}>
-      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1A1A1A' }}>不做 3D 数字人</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6, lineHeight: 1.65 }}>单机环境不可控，观众会盯着技术看，而不是看绣。</Text>
-    </Box>
-    <Box style={{ flexDirection: 'column', width: 260 }}>
-      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1A1A1A' }}>不生成传承人的脸</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6, lineHeight: 1.65 }}>具名真人不可伪造，宁可留白。</Text>
-    </Box>
-    <Box style={{ flexDirection: 'column', width: 260 }}>
-      <Text style={{ fontSize: 16, fontWeight: 'bold', color: '#1A1A1A' }}>不追功能数量</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6, lineHeight: 1.65 }}>22 项功能里 P2 默认不做，先把闭环跑通。</Text>
-    </Box>
-  </Box>
-
-  <Box style={{ position: 'absolute', left: 164, bottom: 84, width: 900, flexDirection: 'column' }}>
-    <Text style={{ fontSize: 18, fontFamily: 'SimSun', color: '#B93B28' }}>最大的不足：内容量。6 张图、8 个节点撑得起演示，撑不起「数字馆」。</Text>
-    <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 10 }}>技术骨架已可扩展，缺的是持续的内容生产——这恰恰是非遗数字化的真实难点。</Text>
-  </Box>
-
-  <Box style={{ position: 'absolute', right: 120, bottom: 56, flexDirection: 'column', alignItems: 'flex-end' }}>
-    <Text style={{ fontSize: 14, color: '#1A1A1A' }}>拾遗 · 广绣数字馆</Text>
-    <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6 }}>2026.12　答辩</Text>
-  </Box>
+  <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right', marginTop: 6 }}>10</Text>
 </Slide>

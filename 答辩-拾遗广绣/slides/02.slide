@@ -1,51 +1,43 @@
-<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>01　选题</Text>
-    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>为什么是广绣</Text>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
-  </Box>
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>01 / 选题</Text>
+  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>为什么是广绣</Text>
+  <Box style={{ width: 1160, height: 1, background: '#C9A961', opacity: 0.5, marginTop: 14 }} />
 
-  <Box style={{ position: 'absolute', left: 60, top: 186, width: 336, flexDirection: 'column' }}>
-    <Box style={{ flexDirection: 'column', paddingBottom: 22 }}>
-      <Text style={{ fontSize: 64, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.05 }}>319</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6 }}>项目序号</Text>
+  <Box style={{ flexDirection: 'row', marginTop: 34, gap: 56, flex: 1 }}>
+    <Box style={{ width: 560, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 92, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1 }}>Ⅶ-20</Text>
+      <Text style={{ fontSize: 15, color: '#6B6357', marginTop: 12, letterSpacing: 1 }}>国家级非遗代表性项目编号 · 传统美术</Text>
+      <Box style={{ width: 520, height: 1, background: '#E7E2D8', marginTop: 30, marginBottom: 30 }} />
+      <Box style={{ flexDirection: 'row', gap: 64 }}>
+        <Box style={{ flexDirection: 'column' }}>
+          <Text style={{ fontSize: 46, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1.1 }}>2006</Text>
+          <Text style={{ fontSize: 15, color: '#6B6357', marginTop: 8 }}>第一批名录，5 月公布</Text>
+        </Box>
+        <Box style={{ flexDirection: 'column' }}>
+          <Text style={{ fontSize: 46, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1.1 }}>319</Text>
+          <Text style={{ fontSize: 15, color: '#6B6357', marginTop: 8 }}>粤绣在名录中的序号</Text>
+        </Box>
+      </Box>
     </Box>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8' }} />
-    <Box style={{ flexDirection: 'column', paddingTop: 22, paddingBottom: 22 }}>
-      <Text style={{ fontSize: 64, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', lineHeight: 1.05 }}>Ⅶ-20</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6 }}>项目编号 · 传统美术</Text>
-    </Box>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8' }} />
-    <Box style={{ flexDirection: 'column', paddingTop: 22 }}>
-      <Text style={{ fontSize: 64, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', lineHeight: 1.05 }}>2006</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 6 }}>第一批国家级名录 · 广州市</Text>
-    </Box>
-  </Box>
 
-  <Box style={{ position: 'absolute', left: 440, top: 186, width: 780, flexDirection: 'column' }}>
-    <Box style={{ flexDirection: 'column', paddingBottom: 26 }}>
-      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A1A1A' }}>史料链完整</Text>
-      <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 10, lineHeight: 1.8 }}>
-        唐 805 卢眉娘尺绢绣经 → 明 1514 龙袍绣片入欧 → 清乾隆绣坊五十余家 → 2006 列入名录。时间轴上的每个点都有出处。
-      </Text>
-    </Box>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8' }} />
-    <Box style={{ flexDirection: 'column', paddingTop: 26, paddingBottom: 26 }}>
-      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A1A1A' }}>技艺可拆解</Text>
-      <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 10, lineHeight: 1.8 }}>
-        钉、垫、拼、缀、铺五种技法，八道工序。能结构化成内容，而不是只能放几张美图。
-      </Text>
-    </Box>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8' }} />
-    <Box style={{ flexDirection: 'column', paddingTop: 26 }}>
-      <Text style={{ fontSize: 22, fontWeight: 'bold', color: '#1A1A1A' }}>视觉可落地</Text>
-      <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 10, lineHeight: 1.8 }}>
-        孔雀、红荔、花鸟是广绣经典题材，既有辨识度，又不至于让 AIGC 画错形制。
-      </Text>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'column', gap: 18 }}>
+        <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.65 }}>
+          它不是「好看的非遗」，而是两件事都能查证：
+        </Text>
+        <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.75 }}>
+          <span style={{ color: '#B93B28', fontWeight: 'bold' }}>史料链完整</span>——唐《杜阳杂编》记卢眉娘尺绢绣经，明正德九年龙袍绣片入欧，清一口通商绣坊成行，民国至当代有传承人谱系，时间轴不靠编。
+        </Text>
+        <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.75 }}>
+          <span style={{ color: '#B93B28', fontWeight: 'bold' }}>技艺可拆解</span>——钉、垫、拼、缀、铺五种技法，从图稿到装裱八道工序，能做成结构化条目，而不是一堆美图。
+        </Text>
+      </Box>
+      <Box style={{ background: '#F8F2E4', borderLeft: '3px solid #B93B28', padding: '18px 20px' }}>
+        <Text style={{ fontSize: 18, color: '#1A1A1A', lineHeight: 1.6 }}>
+          史料能查、技艺能拆，才做得成「数字馆」，而不是一本电子画册。
+        </Text>
+      </Box>
     </Box>
   </Box>
-
-  <Box style={{ position: 'absolute', left: 60, bottom: 34, width: 1160 }}>
-    <Text style={{ fontSize: 14, color: '#6B6357' }}>反例：醒狮视觉更强，但狮头形制复杂，AIGC 极易画错——选材要为「能不能讲对」负责，不只是「好不好看」。</Text>
-  </Box>
+  <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right' }}>02</Text>
 </Slide>

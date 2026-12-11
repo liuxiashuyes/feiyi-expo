@@ -1,54 +1,63 @@
-<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>03　视觉</Text>
-    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>颜色来自技艺本身，不是「国风滤镜」</Text>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>03 / 过程</Text>
+  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>六步走完：每一步都有产出，也有验证</Text>
+  <Box style={{ width: 1160, height: 1, background: '#C9A961', opacity: 0.5, marginTop: 14 }} />
 
-    <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 22, lineHeight: 1.85, width: 1090 }}>
-      广绣设色本就分「威彩」（饱满浓烈）与「淡彩」（三间色为主调）。这组对立被直接做成站点双主题：淡彩用于档案与后台，威彩用于沉浸观展。
-    </Text>
-  </Box>
+  <Text style={{ fontSize: 18, color: '#6B6357', marginTop: 22, lineHeight: 1.6 }}>
+    顺序不能反：需求没定死就写接口，两端一定对不上；素材没登记就上线，合规一定补不回来。
+  </Text>
 
-  <Box style={{ position: 'absolute', left: 60, top: 300, flexDirection: 'row', gap: 26 }}>
-    <Box style={{ flexDirection: 'column', width: 206 }}>
-      <Box style={{ width: 206, height: 118, background: '#FDFBF5', border: '1px solid #E7E2D8' }} />
-      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>素绢</Text>
-      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#FDFBF5　底色</Text>
+  <Box style={{ flexDirection: 'row', marginTop: 26, gap: 28, flex: 1 }}>
+    <Box style={{ width: 340, flexDirection: 'column', gap: 24 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        <Text style={{ fontSize: 13, color: '#FDFBF5', background: '#B93B28', padding: '4px 9px', letterSpacing: 1 }}>阶段一</Text>
+        <Text style={{ fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A' }}>定方向</Text>
+      </Box>
+      <Box style={{ flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 17, color: '#B93B28', fontFamily: 'SimSun', fontWeight: 'bold' }}>01　选题与定位</Text>
+        <Text style={{ fontSize: 16, color: '#1A1A1A', lineHeight: 1.6 }}>产出：项目边界表——做什么、明确不做什么</Text>
+        <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.6 }}>验收：一句话能讲清范围，不靠临场解释</Text>
+      </Box>
+      <Box style={{ flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 17, color: '#B93B28', fontFamily: 'SimSun', fontWeight: 'bold' }}>02　拆需求</Text>
+        <Text style={{ fontSize: 16, color: '#1A1A1A', lineHeight: 1.6 }}>产出：22 项功能标 P0/P1/P2、10 张表、30 个接口草案</Text>
+        <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.6 }}>验收：AI 出草案，人逐条定稿，P2 一律不排期</Text>
+      </Box>
     </Box>
-    <Box style={{ flexDirection: 'column', width: 206 }}>
-      <Box style={{ width: 206, height: 118, background: '#B93B28' }} />
-      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>绛红</Text>
-      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#B93B28　主色 · 点睛</Text>
-    </Box>
-    <Box style={{ flexDirection: 'column', width: 206 }}>
-      <Box style={{ width: 206, height: 118, background: '#2F666D' }} />
-      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>孔雀蓝</Text>
-      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#2F666D　辅色 · 结构</Text>
-    </Box>
-    <Box style={{ flexDirection: 'column', width: 206 }}>
-      <Box style={{ width: 206, height: 118, background: '#AE7B31' }} />
-      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>旧金</Text>
-      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#AE7B31　点缀 · 金线</Text>
-    </Box>
-    <Box style={{ flexDirection: 'column', width: 206 }}>
-      <Box style={{ width: 206, height: 118, background: '#1B1814' }} />
-      <Text style={{ fontSize: 18, fontWeight: 'bold', color: '#1A1A1A', marginTop: 14 }}>墨</Text>
-      <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 4 }}>#1B1814　正文</Text>
-    </Box>
-  </Box>
 
-  <Box style={{ position: 'absolute', left: 60, top: 520, width: 1160, flexDirection: 'row', gap: 40 }}>
-    <Box style={{ flexDirection: 'column', width: 540 }}>
-      <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>克制原则</Text>
-      <Text style={{ fontSize: 17, color: '#4A443B', marginTop: 10, lineHeight: 1.75 }}>
-        绛红只做点睛，面积不超过 10%；旧金对比度仅 3.1:1，只走金线与编号，不承载正文。
-      </Text>
+    <Box style={{ width: 400, flexDirection: 'column', gap: 24 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        <Text style={{ fontSize: 13, color: '#FDFBF5', background: '#2F666D', padding: '4px 9px', letterSpacing: 1 }}>阶段二</Text>
+        <Text style={{ fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A' }}>立契约</Text>
+      </Box>
+      <Box style={{ flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 17, color: '#B93B28', fontFamily: 'SimSun', fontWeight: 'bold' }}>03　接口先行</Text>
+        <Text style={{ fontSize: 16, color: '#1A1A1A', lineHeight: 1.6 }}>产出：方法、路径、参数、错误码、真实请求与响应示例，一份文档</Text>
+        <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.6 }}>验收：两端照同一份文档写，口径不一致以文档为准</Text>
+      </Box>
+      <Box style={{ flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 17, color: '#B93B28', fontFamily: 'SimSun', fontWeight: 'bold' }}>04　分端实现</Text>
+        <Text style={{ fontSize: 16, color: '#1A1A1A', lineHeight: 1.6 }}>产出：管理端 10 页、移动端 7 页，共用一套 Design Token 与工程规范</Text>
+        <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.6 }}>验收：命名、样式、错误处理两端同一口径</Text>
+      </Box>
     </Box>
-    <Box style={{ flexDirection: 'column', width: 540 }}>
-      <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>这就是「威彩 / 淡彩」</Text>
-      <Text style={{ fontSize: 17, color: '#4A443B', marginTop: 10, lineHeight: 1.75 }}>
-        结构层次靠孔雀蓝与素绢撑起，避免落入「红配金」的廉价感——配色是从技艺里读出来的，不是套模板。
-      </Text>
+
+    <Box style={{ width: 336, flexDirection: 'column', gap: 24 }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        <Text style={{ fontSize: 13, color: '#FDFBF5', background: '#C9A961', padding: '4px 9px', letterSpacing: 1 }}>阶段三</Text>
+        <Text style={{ fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A' }}>交证据</Text>
+      </Box>
+      <Box style={{ flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 17, color: '#B93B28', fontFamily: 'SimSun', fontWeight: 'bold' }}>05　造素材</Text>
+        <Text style={{ fontSize: 16, color: '#1A1A1A', lineHeight: 1.6 }}>产出：6 张图、3 张肖像、1 条讲解成片，逐条登记来源与授权</Text>
+        <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.6 }}>验收：后台能筛出「未登记授权」的素材</Text>
+      </Box>
+      <Box style={{ flexDirection: 'column', gap: 10 }}>
+        <Text style={{ fontSize: 17, color: '#B93B28', fontFamily: 'SimSun', fontWeight: 'bold' }}>06　取证交付</Text>
+        <Text style={{ fontSize: 16, color: '#1A1A1A', lineHeight: 1.6 }}>产出：33 条接口用例、8 项合规检查、17 页巡检截图</Text>
+        <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.6 }}>验收：脚本可复跑，换台机器结果一致</Text>
+      </Box>
     </Box>
   </Box>
+  <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right' }}>04</Text>
 </Slide>

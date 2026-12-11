@@ -1,69 +1,67 @@
-<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>08　测试</Text>
-    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>能被复现的结果，才算结果</Text>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>08 / 讲解线</Text>
+  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>讲解不是配音：五个镜头、五句旁白、一条字幕轨</Text>
+  <Box style={{ width: 1160, height: 1, background: '#C9A961', opacity: 0.5, marginTop: 14 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 24, gap: 44, flex: 1 }}>
+    <Box style={{ width: 600, flexDirection: 'column' }}>
+      <Image src="assets/presenter.jpg" style={{ width: 600, height: 337, objectFit: 'cover', borderRadius: 4 }} />
+      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 10, lineHeight: 1.5 }}>
+        成片第 1 秒：讲解员在展厅门口开场，右上角是「AI 生成 · 虚拟讲解员」标识，字幕与旁白逐句对齐
+      </Text>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 40, marginTop: 18 }}>
+        <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4 }}>
+          <Text style={{ fontSize: 44, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1 }}>25.9</Text>
+          <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.2 }}>秒成片</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4 }}>
+          <Text style={{ fontSize: 44, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1 }}>5</Text>
+          <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.2 }}>段镜头 · 每段 5.167 秒</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4 }}>
+          <Text style={{ fontSize: 44, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1 }}>0.01</Text>
+          <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.2 }}>秒字幕精度</Text>
+        </Box>
+      </Box>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center' }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingBottom: 14, borderBottom: '1px solid #E7E2D8' }}>
+        <Text style={{ width: 34, fontSize: 15, color: '#C9A961', fontFamily: 'SimSun' }}>01</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 18, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>先写讲解稿</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>五句话讲完一座馆，开头一句必须能独立成开场</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingTop: 14, paddingBottom: 14, borderBottom: '1px solid #E7E2D8' }}>
+        <Text style={{ width: 34, fontSize: 15, color: '#C9A961', fontFamily: 'SimSun' }}>02</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 18, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>合成旁白</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>五句分别合成，逐句测长，按 5.167 秒镜头网格排入点</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingTop: 14, paddingBottom: 14, borderBottom: '1px solid #E7E2D8' }}>
+        <Text style={{ width: 34, fontSize: 15, color: '#C9A961', fontFamily: 'SimSun' }}>03</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 18, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>定人物锚点帧</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>一张定妆帧定住人物，后续镜头都以它为输入，脸不变</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingTop: 14, paddingBottom: 14, borderBottom: '1px solid #E7E2D8' }}>
+        <Text style={{ width: 34, fontSize: 15, color: '#C9A961', fontFamily: 'SimSun' }}>04</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 18, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>生成五段镜头</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>图生视频：开场、引展、展品、讲述、收尾，全程在展厅内</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingTop: 14 }}>
+        <Text style={{ width: 34, fontSize: 15, color: '#C9A961', fontFamily: 'SimSun' }}>05</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 3 }}>
+          <Text style={{ fontSize: 18, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>合片：混音、字幕、标识</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>旁白压轨、字幕硬烧、角标补在右上角，输出 25.9 秒</Text>
+        </Box>
+      </Box>
+    </Box>
   </Box>
-
-  <Box style={{ position: 'absolute', left: 60, top: 190, flexDirection: 'row', gap: 48 }}>
-    <Box style={{ flexDirection: 'column', width: 210 }}>
-      <Text style={{ fontSize: 60, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.05 }}>33/33</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 8 }}>接口用例全通过</Text>
-    </Box>
-    <Box style={{ flexDirection: 'column', width: 210 }}>
-      <Text style={{ fontSize: 60, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.05 }}>8/8</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 8 }}>合规检查全通过</Text>
-    </Box>
-    <Box style={{ flexDirection: 'column', width: 210 }}>
-      <Text style={{ fontSize: 60, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1.05 }}>17</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 8 }}>页面渲染巡检</Text>
-    </Box>
-    <Box style={{ flexDirection: 'column', width: 210 }}>
-      <Text style={{ fontSize: 60, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1.05 }}>0</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 8 }}>控制台报错</Text>
-    </Box>
-  </Box>
-
-  <Box style={{ position: 'absolute', left: 60, top: 344, width: 1160, height: 1, background: '#E7E2D8' }} />
-
-  <Text style={{ position: 'absolute', left: 60, top: 362, width: 1160, fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>
-    测试中发现的三条真实缺陷（已修复并回归）
-  </Text>
-
-  <Box style={{ position: 'absolute', left: 60, top: 400, width: 1160, flexDirection: 'row', gap: 18 }}>
-    <Text style={{ fontSize: 16, color: '#C9A961', width: 28 }}>01</Text>
-    <Box style={{ flexDirection: 'column', width: 300 }}>
-      <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1A1A1A' }}>时区分桶错位</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 4 }}>趋势接口</Text>
-    </Box>
-    <Text style={{ fontSize: 17, color: '#4A443B', width: 760, lineHeight: 1.6 }}>
-      用 toISOString 按 UTC 截断，东八区「今天」的数据落到昨天。改为本地日期拼接。
-    </Text>
-  </Box>
-
-  <Box style={{ position: 'absolute', left: 60, top: 470, width: 1160, height: 1, background: '#E7E2D8' }} />
-
-  <Box style={{ position: 'absolute', left: 60, top: 486, width: 1160, flexDirection: 'row', gap: 18 }}>
-    <Text style={{ fontSize: 16, color: '#C9A961', width: 28 }}>02</Text>
-    <Box style={{ flexDirection: 'column', width: 300 }}>
-      <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1A1A1A' }}>接口契约不严</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 4 }}>图集接口</Text>
-    </Box>
-    <Text style={{ fontSize: 17, color: '#4A443B', width: 760, lineHeight: 1.6 }}>
-      ai_generated 返回 1/0 而非布尔，前端 === true 判断失效。改在 service 出口统一 Boolean()。
-    </Text>
-  </Box>
-
-  <Box style={{ position: 'absolute', left: 60, top: 556, width: 1160, height: 1, background: '#E7E2D8' }} />
-
-  <Box style={{ position: 'absolute', left: 60, top: 572, width: 1160, flexDirection: 'row', gap: 18 }}>
-    <Text style={{ fontSize: 16, color: '#C9A961', width: 28 }}>03</Text>
-    <Box style={{ flexDirection: 'column', width: 300 }}>
-      <Text style={{ fontSize: 19, fontWeight: 'bold', color: '#1A1A1A' }}>rpx 未被转换</Text>
-      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 4 }}>图集布局</Text>
-    </Box>
-    <Text style={{ fontSize: 17, color: '#4A443B', width: 760, lineHeight: 1.6 }}>
-      calc(50% - 8rpx) 里的 rpx 不生效，双列退化成单列。改用 48.5% + space-between。
-    </Text>
-  </Box>
+  <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right' }}>09</Text>
 </Slide>

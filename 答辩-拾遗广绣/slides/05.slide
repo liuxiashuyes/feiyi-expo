@@ -1,43 +1,58 @@
-<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>04　架构</Text>
-    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>两端一服务，分层到能替换</Text>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>04 / 设计</Text>
+  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>一套色阶，两个主题：颜色从绣品里取</Text>
+  <Box style={{ width: 1160, height: 1, background: '#C9A961', opacity: 0.5, marginTop: 14 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 30, height: 128 }}>
+    <Box style={{ width: 330, background: '#B93B28', flexDirection: 'column', justifyContent: 'flex-end', padding: 16 }}>
+      <Text style={{ fontSize: 20, fontFamily: 'SimSun', fontWeight: 'bold', color: '#FDFBF5' }}>绛红</Text>
+      <Text style={{ fontSize: 14, color: '#FDFBF5', opacity: 0.8, marginTop: 4 }}>#B93B28 · 主色，标题与关键动作</Text>
+    </Box>
+    <Box style={{ width: 250, background: '#2F666D', flexDirection: 'column', justifyContent: 'flex-end', padding: 16 }}>
+      <Text style={{ fontSize: 20, fontFamily: 'SimSun', fontWeight: 'bold', color: '#FDFBF5' }}>孔雀蓝</Text>
+      <Text style={{ fontSize: 14, color: '#FDFBF5', opacity: 0.8, marginTop: 4 }}>#2F666D · 辅色，第二序列</Text>
+    </Box>
+    <Box style={{ width: 210, background: '#C9A961', flexDirection: 'column', justifyContent: 'flex-end', padding: 16 }}>
+      <Text style={{ fontSize: 20, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A' }}>旧金</Text>
+      <Text style={{ fontSize: 14, color: '#1A1A1A', opacity: 0.75, marginTop: 4 }}>#C9A961 · 分区细线</Text>
+    </Box>
+    <Box style={{ width: 190, background: '#F8F2E4', border: '1px solid #E7E2D8', flexDirection: 'column', justifyContent: 'flex-end', padding: 16 }}>
+      <Text style={{ fontSize: 20, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A' }}>素绢</Text>
+      <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 4 }}>#FDFBF5 · 底色</Text>
+    </Box>
+    <Box style={{ width: 180, background: '#1A1A1A', flexDirection: 'column', justifyContent: 'flex-end', padding: 16 }}>
+      <Text style={{ fontSize: 20, fontFamily: 'SimSun', fontWeight: 'bold', color: '#FDFBF5' }}>墨</Text>
+      <Text style={{ fontSize: 14, color: '#FDFBF5', opacity: 0.75, marginTop: 4 }}>#1A1A1A · 正文</Text>
+    </Box>
   </Box>
 
-  <Box style={{ position: 'absolute', left: 60, top: 196, width: 1160, flexDirection: 'column' }}>
-    <Box style={{ flexDirection: 'row', alignItems: 'center', border: '1px solid #E7E2D8', background: '#FFFFFF', padding: '22px 26px', gap: 28 }}>
-      <Text style={{ fontSize: 26, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', width: 96 }}>前端</Text>
-      <Text style={{ fontSize: 19, color: '#1A1A1A' }}>uni-app H5（公众端）　·　Vue 3 + Element Plus（管理端）</Text>
-    </Box>
-
-    <Text style={{ fontSize: 16, color: '#C9A961', textAlign: 'center', marginTop: 8, marginBottom: 8 }}>↓　HTTP / JSON　↓</Text>
-
-    <Box style={{ flexDirection: 'row', alignItems: 'center', border: '1px solid #B93B28', background: '#FCEFEC', padding: '22px 26px', gap: 28 }}>
-      <Text style={{ fontSize: 26, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', width: 96 }}>接口</Text>
-      <Text style={{ fontSize: 19, color: '#1A1A1A' }}>routes → controllers → services → dao　（统一响应体 / 错误码 / 限流 / 上传白名单）</Text>
-    </Box>
-
-    <Text style={{ fontSize: 16, color: '#C9A961', textAlign: 'center', marginTop: 8, marginBottom: 8 }}>↓　Knex 参数绑定　↓</Text>
-
-    <Box style={{ flexDirection: 'row', alignItems: 'center', border: '1px solid #E7E2D8', background: '#FFFFFF', padding: '22px 26px', gap: 28 }}>
-      <Text style={{ fontSize: 26, fontFamily: 'SimSun', fontWeight: 'bold', color: '#AE7B31', width: 96 }}>数据</Text>
-      <Text style={{ fontSize: 19, color: '#1A1A1A' }}>Knex 迁移与种子（可回滚）　→　MySQL 8.4 · utf8mb4 · 10 张表</Text>
-    </Box>
-  </Box>
-
-  <Box style={{ position: 'absolute', left: 60, top: 566, width: 1160, flexDirection: 'row', gap: 60 }}>
-    <Box style={{ flexDirection: 'column', width: 520 }}>
-      <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>为什么坚持分层</Text>
-      <Text style={{ fontSize: 16, color: '#4A443B', marginTop: 8, lineHeight: 1.7 }}>
-        controller 只取参数与封响应，service 承担规则，dao 只管取数。AI 生成的模块可逐个替换而不牵连全站。
+  <Box style={{ flexDirection: 'row', marginTop: 34, gap: 46 }}>
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28' }}>威彩</Text>
+      <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.7 }}>
+        外销欧洲时迎合当地审美，用饱和的七彩原色，重光影变化。界面里对应「展品图集」的深色底与高对比，让绣面本身的颜色先说话。
       </Text>
     </Box>
-    <Box style={{ flexDirection: 'column', width: 520 }}>
-      <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>为什么用 Knex</Text>
-      <Text style={{ fontSize: 16, color: '#4A443B', marginTop: 8, lineHeight: 1.7 }}>
-        参数绑定天然防注入，迁移可回滚；一条 reset 命令把库恢复到种子状态，答辩演示不怕数据被改乱。
+    <Box style={{ width: 1, background: '#E7E2D8' }} />
+    <Box style={{ flex: 1, flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D' }}>淡彩</Text>
+      <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.7 }}>
+        文人题材以三间色为主，讲层次与留白。对应「时间轴、工序」的浅底与细线，信息密但不压画面。
+      </Text>
+    </Box>
+    <Box style={{ width: 1, background: '#E7E2D8' }} />
+    <Box style={{ width: 300, flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 22, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A' }}>落地方式</Text>
+      <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.7 }}>
+        写成 Design Token 变量，两套主题只换变量，组件一行不改，切换无闪烁。
       </Text>
     </Box>
   </Box>
+
+  <Box style={{ background: '#F8F2E4', borderLeft: '3px solid #B93B28', padding: '18px 20px', marginTop: 30 }}>
+    <Text style={{ fontSize: 18, color: '#1A1A1A', lineHeight: 1.6 }}>
+      这些色值不是审美偏好，是从广绣「威彩 / 淡彩」两套设色逻辑里取的——所以两端界面放在一起也不打架。
+    </Text>
+  </Box>
+  <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right', marginTop: 8 }}>05</Text>
 </Slide>

@@ -1,0 +1,9 @@
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center' }}>
+  <Box style={{ width: 64, height: 3, background: '#B93B28', marginBottom: 44 }} />
+  <Text style={{ fontSize: 44, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', lineHeight: 1.5, textAlign: 'center' }}>
+    一根丝线留住岭南的光，<br />一个展馆留住它的做法。
+  </Text>
+  <Text style={{ fontSize: 18, color: '#6B6357', marginTop: 34, letterSpacing: 4 }}>拾遗 · 广绣数字馆</Text>
+  <Box style={{ width: 1, height: 40, background: '#C9A961', marginTop: 30, marginBottom: 30 }} />
+  <Text style={{ fontSize: 15, color: '#6B6357', letterSpacing: 2 }}>何迅毅 · 2420505310　｜　2026.12</Text>
+</Slide>

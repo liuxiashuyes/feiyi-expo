@@ -1,43 +1,74 @@
-<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 4 }}>05　移动端</Text>
-    <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>七个页面，一条观展动线</Text>
-    <Box style={{ width: '100%', height: 1, background: '#E7E2D8', marginTop: 18 }} />
-  </Box>
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>05 / 实现 · 后端</Text>
+  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>四层拆开，30 个接口先自测一遍再交</Text>
+  <Box style={{ width: 1160, height: 1, background: '#C9A961', opacity: 0.5, marginTop: 14 }} />
 
-  <Box style={{ position: 'absolute', left: 60, top: 186, width: 200, height: 434 }}>
-    <Image src="assets/m_home.png" style={{ width: 200, height: 434, border: '1px solid #E7E2D8' }} />
-  </Box>
-  <Text style={{ position: 'absolute', left: 60, top: 630, width: 200, fontSize: 14, color: '#6B6357' }}>首页 · 卷轴开场</Text>
+  <Box style={{ flexDirection: 'row', marginTop: 30, gap: 48, flex: 1 }}>
+    <Box style={{ width: 540, flexDirection: 'column', gap: 14 }}>
+      <Box style={{ flexDirection: 'row', background: '#B93B28', padding: '16px 18px', alignItems: 'center', gap: 16 }}>
+        <Text style={{ fontSize: 13, color: '#FDFBF5', opacity: 0.8, letterSpacing: 2, width: 56 }}>接口层</Text>
+        <Box style={{ flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 18, color: '#FDFBF5', fontFamily: 'SimSun', fontWeight: 'bold' }}>routes → controllers</Text>
+          <Text style={{ fontSize: 14, color: '#FDFBF5', opacity: 0.85 }}>只做路径绑定、参数提取、响应封装</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', background: '#2F666D', padding: '16px 18px', alignItems: 'center', gap: 16 }}>
+        <Text style={{ fontSize: 13, color: '#FDFBF5', opacity: 0.8, letterSpacing: 2, width: 56 }}>业务层</Text>
+        <Box style={{ flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 18, color: '#FDFBF5', fontFamily: 'SimSun', fontWeight: 'bold' }}>services</Text>
+          <Text style={{ fontSize: 14, color: '#FDFBF5', opacity: 0.85 }}>业务规则集中在这里，唯一允许写判断的地方</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', background: '#C9A961', padding: '16px 18px', alignItems: 'center', gap: 16 }}>
+        <Text style={{ fontSize: 13, color: '#1A1A1A', opacity: 0.7, letterSpacing: 2, width: 56 }}>数据层</Text>
+        <Box style={{ flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 18, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>dao → Knex → MySQL / SQLite</Text>
+          <Text style={{ fontSize: 14, color: '#1A1A1A', opacity: 0.8 }}>只做数据访问，禁止跨层调用；换驱动不改业务代码</Text>
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.7, marginTop: 6 }}>
+        分层的意义是可替换：任何一个模块交给 AI 重写，都能单独替换、单独测，不用动其他层。
+      </Text>
+    </Box>
 
-  <Box style={{ position: 'absolute', left: 286, top: 260, width: 166, height: 360 }}>
-    <Image src="assets/m_gallery.png" style={{ width: 166, height: 360, border: '1px solid #E7E2D8' }} />
-  </Box>
-  <Text style={{ position: 'absolute', left: 286, top: 630, width: 166, fontSize: 14, color: '#6B6357' }}>展馆 · 图集</Text>
-
-  <Box style={{ position: 'absolute', left: 478, top: 260, width: 166, height: 360 }}>
-    <Image src="assets/m_guide.png" style={{ width: 166, height: 360, border: '1px solid #E7E2D8' }} />
-  </Box>
-  <Text style={{ position: 'absolute', left: 478, top: 630, width: 166, fontSize: 14, color: '#6B6357' }}>讲解 · 立绘与字幕</Text>
-
-  <Box style={{ position: 'absolute', left: 700, top: 190, width: 520, flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2 }}>讲解不是「放个播放器」</Text>
-    <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 10, lineHeight: 1.85 }}>
-      语音逐句合成、逐句测长，字幕与音频按句对齐；拖动进度到第 3 句，高亮一定落在第 3 句上。
-    </Text>
-
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2, marginTop: 30 }}>没有音频时不假装</Text>
-    <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 10, lineHeight: 1.85 }}>
-      无音轨时进入「字幕预览模式」，页面顶部明确标注，按字幕节奏推进——可以验证交互，但不冒充真实配音。
-    </Text>
-
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 2, marginTop: 30 }}>横向时间轴</Text>
-    <Text style={{ fontSize: 18, color: '#4A443B', marginTop: 10, lineHeight: 1.85 }}>
-      八个年代节点横向铺开，点节点在下方展开事件卡；从唐代尺绢绣经到 2006 年列入名录。
-    </Text>
-
-    <Box style={{ marginTop: 34, padding: 18, background: '#F8F2E4' }}>
-      <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.7 }}>首页主视觉与图集均为 AIGC 生成，页面带「AI 生成 · 示意」角标。</Text>
+    <Box style={{ flex: 1, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 15, color: '#B93B28', letterSpacing: 2, marginBottom: 12 }}>接口完成后必做的六项检查</Text>
+      <Box style={{ flexDirection: 'row', gap: 20 }}>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 0 }}>
+          <Box style={{ paddingBottom: 12, borderBottom: '1px solid #E7E2D8' }}>
+            <Text style={{ fontSize: 17, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>① 参数化查询全覆盖</Text>
+            <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 3 }}>dao 层无一处字符串拼 SQL</Text>
+          </Box>
+          <Box style={{ paddingTop: 12, paddingBottom: 12, borderBottom: '1px solid #E7E2D8' }}>
+            <Text style={{ fontSize: 17, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>② 敏感字段脱敏</Text>
+            <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 3 }}>不返回 password_hash，联系方式掩码</Text>
+          </Box>
+          <Box style={{ paddingTop: 12, paddingBottom: 12, borderBottom: '1px solid #E7E2D8' }}>
+            <Text style={{ fontSize: 17, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>③ 错误信息不外泄</Text>
+            <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 3 }}>异常不回堆栈，只给错误码与提示</Text>
+          </Box>
+        </Box>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 0 }}>
+          <Box style={{ paddingBottom: 12, borderBottom: '1px solid #E7E2D8' }}>
+            <Text style={{ fontSize: 17, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>④ 分页参数有上限</Text>
+            <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 3 }}>pageSize 传 999 被钳制为 50</Text>
+          </Box>
+          <Box style={{ paddingTop: 12, paddingBottom: 12, borderBottom: '1px solid #E7E2D8' }}>
+            <Text style={{ fontSize: 17, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>⑤ 关键接口有鉴权</Text>
+            <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 3 }}>JWT + 角色校验，editor 越权应 403</Text>
+          </Box>
+          <Box style={{ paddingTop: 12 }}>
+            <Text style={{ fontSize: 17, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>⑥ 限流与上传白名单</Text>
+            <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 3 }}>登录/留言 60s 10 次；只收 jpg/png/webp</Text>
+          </Box>
+        </Box>
+      </Box>
+      <Box style={{ background: '#F8F2E4', borderLeft: '3px solid #B93B28', padding: '14px 18px', marginTop: 22 }}>
+        <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.6 }}>
+          六项不是写完补的，是每生成一个模块就跑一遍——33 条用例全部脚本化。
+        </Text>
+      </Box>
     </Box>
   </Box>
+  <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right' }}>06</Text>
 </Slide>

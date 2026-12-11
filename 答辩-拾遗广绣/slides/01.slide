@@ -1,23 +1,24 @@
-<Slide style={{ padding: 60, background: '#FDFBF5', position: 'relative', fontFamily: 'Microsoft YaHei' }}>
-  <Box style={{ position: 'absolute', left: 120, top: 152, width: 4, height: 336, background: '#B93B28' }} />
-
-  <Box style={{ position: 'absolute', left: 160, top: 96, width: 720, flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#AE7B31', letterSpacing: 5 }}>非遗文化数字化展览</Text>
-    <Text style={{ fontSize: 88, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', lineHeight: 1.15, marginTop: 16 }}>拾遗</Text>
-    <Text style={{ fontSize: 32, fontFamily: 'SimSun', color: '#B93B28', marginTop: 10, letterSpacing: 8 }}>广绣数字馆</Text>
-    <Box style={{ width: 280, height: 1, background: '#C9A961', marginTop: 36 }} />
-    <Text style={{ fontSize: 18, color: '#6B6357', marginTop: 26, lineHeight: 1.95 }}>
-      一针一线，绣出岭南。<br />把针法、丝理与光影，做成可浏览、可听闻的展览。
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'row', alignItems: 'stretch', justifyContent: 'space-between' }}>
+  <Box style={{ flexDirection: 'column', justifyContent: 'center', width: 760, gap: 26 }}>
+    <Text style={{ fontSize: 14, color: '#B93B28', letterSpacing: 3 }}>网页前端技术 · 综合大作业</Text>
+    <Box style={{ flexDirection: 'column', gap: 10 }}>
+      <Text style={{ fontSize: 88, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 1.05 }}>拾遗</Text>
+      <Text style={{ fontSize: 46, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', letterSpacing: 8, lineHeight: 1.2 }}>广绣数字馆</Text>
+    </Box>
+    <Box style={{ width: 120, height: 1, background: '#C9A961', marginTop: 8, marginBottom: 8 }} />
+    <Text style={{ fontSize: 19, color: '#6B6357', lineHeight: 1.7, width: 620 }}>
+      用四条线——图集、时间轴、讲解、工序，<br />把一门靠口传身授的手艺做成可查阅的内容。
+    </Text>
+    <Text style={{ fontSize: 14, color: '#6B6357', marginTop: 26, letterSpacing: 1 }}>
+      何迅毅 · 2420505310　｜　国家级非物质文化遗产 · 粤绣（广绣）　｜　2026.12
     </Text>
   </Box>
-
-  <Box style={{ position: 'absolute', right: 130, top: 200, width: 172, height: 172, border: '2px solid #B93B28', alignItems: 'center', justifyContent: 'center', flexDirection: 'column' }}>
-    <Text style={{ fontSize: 40, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', letterSpacing: 2 }}>Ⅶ-20</Text>
-    <Text style={{ fontSize: 13, color: '#6B6357', marginTop: 10, letterSpacing: 2 }}>国家级非遗</Text>
-  </Box>
-
-  <Box style={{ position: 'absolute', left: 160, bottom: 56, flexDirection: 'column' }}>
-    <Text style={{ fontSize: 14, color: '#6B6357' }}>网页前端技术综合大作业 · 答辩</Text>
-    <Text style={{ fontSize: 14, color: '#AE7B31', marginTop: 8, letterSpacing: 1 }}>2026.12　单人完成五个角色：产品 · 后端 · PC 前端 · 移动前端 · 素材测试</Text>
+  <Box style={{ width: 260, flexDirection: 'column', justifyContent: 'space-between', alignItems: 'center', background: '#B93B28', padding: '40px 0 28px 0' }}>
+    <Text style={{ fontSize: 13, color: '#F8F2E4', letterSpacing: 6, opacity: 0.75 }}>FEIYI</Text>
+    <Box style={{ flexDirection: 'column', alignItems: 'center', gap: 6 }}>
+      <Text style={{ fontSize: 64, fontFamily: 'SimSun', fontWeight: 'bold', color: '#FDFBF5', lineHeight: 1.15 }}>广</Text>
+      <Text style={{ fontSize: 64, fontFamily: 'SimSun', fontWeight: 'bold', color: '#FDFBF5', lineHeight: 1.15 }}>绣</Text>
+    </Box>
+    <Text style={{ fontSize: 13, color: '#F8F2E4', letterSpacing: 2, opacity: 0.75 }}>Ⅶ-20 · 2006</Text>
   </Box>
 </Slide>

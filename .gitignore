@@ -18,3 +18,6 @@ db/_test.sqlite3
 .DS_Store
 Thumbs.db
 答辩-拾遗广绣/.cache/
+
+# PPT 旧版归档
+答辩-拾遗广绣/_v1/

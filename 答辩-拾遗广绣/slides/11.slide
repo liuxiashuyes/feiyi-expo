@@ -1,0 +1,61 @@
+<Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column' }}>
+  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>10 / 交付</Text>
+  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>换台机器也能跑起来：仓库、命令、五份文档</Text>
+  <Box style={{ width: 1160, height: 1, background: '#C9A961', opacity: 0.5, marginTop: 14 }} />
+
+  <Box style={{ flexDirection: 'row', marginTop: 30, gap: 46, flex: 1 }}>
+    <Box style={{ width: 430, flexDirection: 'column', gap: 16 }}>
+      <Text style={{ fontSize: 14, color: '#B93B28', letterSpacing: 2 }}>代码仓库</Text>
+      <Text style={{ fontSize: 19, color: '#1A1A1A', lineHeight: 1.5, fontFamily: 'SimSun', fontWeight: 'bold' }}>
+        github.com/liuxiashuyes/feiyi-expo
+      </Text>
+      <Box style={{ flexDirection: 'column', gap: 10, marginTop: 4 }}>
+        <Box style={{ flexDirection: 'row', gap: 10 }}>
+          <Text style={{ width: 92, fontSize: 15, color: '#6B6357' }}>主分支</Text>
+          <Text style={{ flex: 1, fontSize: 15, color: '#1A1A1A' }}>main，可交付版本；develop 集成</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 10 }}>
+          <Text style={{ width: 92, fontSize: 15, color: '#6B6357' }}>功能分支</Text>
+          <Text style={{ flex: 1, fontSize: 15, color: '#1A1A1A' }}>feature/server、admin、mobile、assets</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 10 }}>
+          <Text style={{ width: 92, fontSize: 15, color: '#6B6357' }}>提交格式</Text>
+          <Text style={{ flex: 1, fontSize: 15, color: '#1A1A1A' }}>feat / fix / docs / test / chore / refactor（scope）</Text>
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.6, marginTop: 6 }}>
+        两端共用一份 .lingma/rules：命名、样式、错误处理口径写死在规范里，AI 换多少个模型都按同一套来。
+      </Text>
+    </Box>
+
+    <Box style={{ flex: 1, flexDirection: 'column' }}>
+      <Text style={{ fontSize: 14, color: '#B93B28', letterSpacing: 2, marginBottom: 12 }}>启动三端</Text>
+      <Box style={{ background: '#1A1A1A', padding: '18px 20px', flexDirection: 'column', gap: 12 }}>
+        <Box style={{ flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 13, color: '#C9A961', fontFamily: 'Consolas' }}># 后端 · http://localhost:3000</Text>
+          <Text style={{ fontSize: 14, color: '#FDFBF5', fontFamily: 'Consolas', lineHeight: 1.5 }}>cd server && npm i && npm run migrate && npm run seed && npm run dev</Text>
+        </Box>
+        <Box style={{ flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 13, color: '#C9A961', fontFamily: 'Consolas' }}># 管理端 · :5173</Text>
+          <Text style={{ fontSize: 14, color: '#FDFBF5', fontFamily: 'Consolas', lineHeight: 1.5 }}>cd admin && npm i && npm run dev</Text>
+        </Box>
+        <Box style={{ flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 13, color: '#C9A961', fontFamily: 'Consolas' }}># 移动端 H5 · :5174</Text>
+          <Text style={{ fontSize: 14, color: '#FDFBF5', fontFamily: 'Consolas', lineHeight: 1.5 }}>cd mobile && npm i && npm run dev:h5</Text>
+        </Box>
+      </Box>
+      <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.6, marginTop: 10 }}>
+        没有 MySQL 也能演示：切 SQLite 后同样一条 migrate + seed 就出数据。
+      </Text>
+    </Box>
+  </Box>
+
+  <Box style={{ flexDirection: 'row', gap: 12, marginTop: 20 }}>
+    <Text style={{ fontSize: 14, color: '#1A1A1A', background: '#F8F2E4', padding: '6px 12px' }}>需求与设计说明书</Text>
+    <Text style={{ fontSize: 14, color: '#1A1A1A', background: '#F8F2E4', padding: '6px 12px' }}>接口自测报告</Text>
+    <Text style={{ fontSize: 14, color: '#1A1A1A', background: '#F8F2E4', padding: '6px 12px' }}>测试报告</Text>
+    <Text style={{ fontSize: 14, color: '#1A1A1A', background: '#F8F2E4', padding: '6px 12px' }}>素材来源与授权清单</Text>
+    <Text style={{ fontSize: 14, color: '#1A1A1A', background: '#F8F2E4', padding: '6px 12px' }}>AI 使用声明</Text>
+  </Box>
+  <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right', marginTop: 8 }}>11</Text>
+</Slide>
