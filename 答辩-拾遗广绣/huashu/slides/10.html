@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:960pt;height:540pt;background:#F4EFE4;font-family:"Noto Serif SC",serif;position:relative;overflow:hidden}
+.band{position:absolute;left:0;top:0;width:14pt;height:540pt;background:#B93B28}
+.rail{position:absolute;left:42pt;top:50pt;width:104pt;height:436pt;border-left:1px solid #C9BFA8;padding-left:14pt}
+.rail p{font-family:"Noto Sans SC",sans-serif;font-size:12pt;color:#655B4B;line-height:2.0}
+.rail p.tag{font-size:14pt;color:#8C2B1B;font-weight:bold;margin-bottom:8pt}
+.main{position:absolute;left:170pt;top:48pt;width:742pt;height:436pt;overflow:hidden}
+.eyebrow{font-family:"Noto Sans SC",sans-serif;font-size:12pt;color:#655B4B;letter-spacing:2pt}
+h1{font-size:31pt;color:#1C1815;margin-top:8pt;line-height:1.32;font-weight:900}
+.hair{width:742pt;height:1px;background:#C9BFA8;margin-top:16pt}
+.page{position:absolute;right:44pt;bottom:22pt}
+.page p{font-family:"Noto Sans SC",sans-serif;font-size:12pt;color:#655B4B}
+.foot{position:absolute;left:170pt;top:488pt;width:742pt;border-top:1px solid #C9BFA8;padding-top:8pt}
+.foot p{font-family:"Noto Sans SC",sans-serif;font-size:11pt;color:#655B4B}
+.k{font-family:"Noto Sans SC",sans-serif;font-size:13pt;color:#8C2B1B;letter-spacing:2pt}
+.v{font-size:19pt;color:#1C1815;line-height:1.6}
+.vm{font-size:18pt;color:#4A4238;line-height:1.65}
+.box{border:1px solid #C9BFA8;padding:12pt 14pt}
+.boxred{background:#B93B28;padding:12pt 14pt}
+.boxred p{color:#F4EFE4}
+.red{color:#8C2B1B}
+.note{margin-top:18pt;border-left:3pt solid #B93B28;padding-left:12pt}
+.note p{font-size:18pt;color:#4A4238;line-height:1.6}
+.rowline{display:flex;border-top:1px solid #C9BFA8;align-items:center;min-height:44pt}
+.rowline:last-child{border-bottom:1px solid #C9BFA8}
+.lab{width:110pt;font-family:"Noto Sans SC",sans-serif;font-size:14pt;color:#8C2B1B}
+.val{flex:1;font-size:18pt;color:#1C1815;line-height:1.5}
+.num{font-family:"Noto Serif SC",serif;font-size:38pt;color:#8C2B1B;font-weight:900;line-height:1}
+.numcap{font-family:"Noto Sans SC",sans-serif;font-size:13pt;color:#655B4B;line-height:1.5; margin-top:6pt}
+</style></head><body><div class="band"></div><div class="rail"><p class="tag">合规审查</p><p>八项检查</p><p>逐条留证</p><p>越权实测</p><p>回归</p></div><div class="main"><p class="eyebrow">04 · 合规审查</p><h1>检查与证据</h1><div class="hair"></div>
+<div style="display:flex;gap:14pt;margin-top:22pt">
+<div class="box" style="flex:1"><p class="k">注入与越权</p><p class="vm" style="margin-top:8pt">SQL 注入返回 400；editor 令牌调管理员接口返回 403</p></div>
+<div class="box" style="flex:1"><p class="k">敏感信息与限流</p><p class="vm" style="margin-top:8pt">不返回 password_hash，手机号掩码；超限 429</p></div>
+<div class="box" style="flex:1"><p class="k">素材与运行</p><p class="vm" style="margin-top:8pt">AI 角标常驻；iOS Safari 与安卓 Chrome 各走一遍</p></div>
+</div>
+<div style="display:flex;gap:34pt;margin-top:26pt">
+<div><p class="num">33/33</p><p class="numcap">接口用例全过</p></div>
+<div><p class="num">8/8</p><p class="numcap">合规检查全过</p></div>
+<div><p class="num">17</p><p class="numcap">页页面巡检<br>零控制台报错</p></div>
+<div style="flex:1"><p class="k">证据可查</p><p class="vm" style="margin-top:8pt">每项都留截图或命令输出，不靠「我注意了」。</p></div>
+</div>
+</div><div class="foot"><p>拾遗 · 广绣数字馆</p></div><div class="page"><p>10</p></div></body></html>

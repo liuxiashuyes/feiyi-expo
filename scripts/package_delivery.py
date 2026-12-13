@@ -47,7 +47,7 @@ README = """拾遗 · 广绣数字馆 —— 交付说明与 Git 仓库地址
 一、Git 仓库地址
 
     仓库：https://github.com/liuxiashuyes/feiyi-expo
-    主分支：main（可交付版本，打 tag v1.0.1）
+    主分支：main（可交付版本，打 tag v1.0.2）
     开发分支：develop；功能分支 feature/server、feature/admin、feature/mobile、feature/assets
     提交规范：<type>(<scope>): <说明>，type ∈ feat/fix/docs/test/chore/refactor
     克隆：git clone https://github.com/liuxiashuyes/feiyi-expo.git
@@ -71,9 +71,9 @@ README = """拾遗 · 广绣数字馆 —— 交付说明与 Git 仓库地址
        仓库地址见本文件第一节。
 
     4. 答辩演示录屏（约 2 分钟）
-       单独提交：{sid}-{name}-综合大作业-演示.mp4
+       单独提交：{sid}-{name}-综合大作业-演示.mp4（时长 1 分 58 秒，不进 doc.zip）
 
-    答辩 PPT：答辩PPT-拾遗广绣.pptx（备用，不计入必交项）
+    答辩 PPT：答辩-拾遗广绣.pptx（书卷气版，备用，不计入必交项）
 
 三、压缩包命名（与考核文档一致）
 
@@ -180,9 +180,18 @@ def main():
     print('  -> Git仓库地址与运行说明.txt')
 
     print('[3/5] 复制答辩 PPT')
-    ppt_src = os.path.join(ROOT, '答辩-拾遗广绣', '答辩-拾遗广绣.pptx')
-    ppt_dst = os.path.join(OUT, '答辩PPT-拾遗广绣.pptx')
-    if os.path.exists(ppt_src):
+    # 书卷气版为当前定稿；huashu/ 下的 pptx 为源，顶层同名文件为兼容旧路径的副本
+    ppt_candidates = [
+        os.path.join(ROOT, '答辩-拾遗广绣', 'huashu', '答辩-拾遗广绣-书卷气版.pptx'),
+        os.path.join(ROOT, '答辩-拾遗广绣', '答辩-拾遗广绣.pptx'),
+    ]
+    ppt_src = next((p for p in ppt_candidates if os.path.exists(p)), None)
+    ppt_dst = os.path.join(OUT, '答辩-拾遗广绣.pptx')
+    legacy = os.path.join(OUT, '答辩PPT-拾遗广绣.pptx')
+    if os.path.exists(legacy):
+        os.remove(legacy)
+        print('  - 清理旧命名 -> 答辩PPT-拾遗广绣.pptx')
+    if ppt_src:
         try:
             shutil.copy2(ppt_src, ppt_dst)
         except PermissionError:
@@ -201,12 +210,11 @@ def main():
         zf.write(os.path.join(OUT, 'Git仓库地址与运行说明.txt'),
                  'Git仓库地址与运行说明.txt')
         n = zip_tree(zf, 'docs/qa', '证据截图')
-        video = [f for f in os.listdir(OUT) if f.endswith(('.mp4', '.mov'))]
-        for v in video:
-            zf.write(os.path.join(OUT, v), v)
+        # 录屏单独提交（123MB），不塞进 doc 包，避免文档包体量与平台上传上限冲突
+        video = [f for f in os.listdir(OUT) if f.lower().endswith(('.mp4', '.mov'))]
     print('  ->', os.path.basename(doc_zip),
           round(os.path.getsize(doc_zip) / 1048576, 1), 'MB',
-          f'(证据 {n} 个文件，录屏 {len(video)} 个)')
+          f'(证据 {n} 个文件；录屏 {len(video)} 个未打包，单独提交)')
 
     print('[5/5] 打包 src.zip')
     src_zip = os.path.join(OUT, f'{stem}-src.zip')

@@ -1,0 +1,43 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>方向1 内容页 · 吕敬人书籍设计</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:960pt;height:540pt;background:#F4EFE4;font-family:"Noto Serif SC",serif;position:relative;overflow:hidden}
+.band{position:absolute;left:0;top:0;width:14pt;height:540pt;background:#B93B28}
+.rail{position:absolute;left:42pt;top:56pt;width:96pt;height:430pt;border-left:1px solid #C9BFA8;padding-left:14pt}
+.rail p{font-family:"Noto Sans SC",sans-serif;font-size:11pt;color:#8A7E6A;line-height:2.0}
+.rail p.tag{font-size:13pt;color:#B93B28;font-weight:bold;margin-bottom:8pt}
+.main{position:absolute;left:170pt;top:52pt;width:730pt;height:430pt}
+.eyebrow{font-family:"Noto Sans SC",sans-serif;font-size:12pt;color:#8A7E6A;letter-spacing:2pt}
+h1{font-size:33pt;color:#1C1815;margin-top:10pt;line-height:1.35;font-weight:900}
+.hair{width:730pt;height:1px;background:#C9BFA8;margin-top:18pt}
+.layers{margin-top:26pt}
+.layer{display:flex;align-items:stretch;margin-bottom:12pt;min-height:52pt}
+.lname{width:120pt;background:#1C1815;display:flex;align-items:center;justify-content:center}
+.lname p{font-size:15pt;color:#F4EFE4;font-weight:bold}
+.lcells{display:flex;flex:1;gap:6pt;margin-left:6pt}
+.cell{flex:1;display:flex;align-items:center;justify-content:center;border:1px solid #1C1815}
+.cell p{font-size:14pt;color:#1C1815}
+.cell.red{background:#B93B28}.cell.red p{color:#F4EFE4}
+.cell.blue{background:#2F666D}.cell.blue p{color:#F4EFE4}
+.cell.gold{background:#C9A961}.cell.gold p{color:#1C1815}
+.cell.grey{background:#D8D0BE}
+.note{margin-top:20pt;border-left:3pt solid #B93B28;padding-left:12pt}
+.note p{font-size:15pt;color:#5A5147;line-height:1.7}
+.page{position:absolute;right:44pt;bottom:26pt}
+.page p{font-family:"Noto Sans SC",sans-serif;font-size:11pt;color:#8A7E6A}
+</style></head><body>
+<div class="band"></div>
+<div class="rail"><p class="tag">02 / 功能实现</p><p>能力</p><p>分层</p><p>单一事实源</p></div>
+<div class="main">
+<p class="eyebrow">03 · 功能实现</p>
+<h1>后端分四层，两端共用一套接口</h1>
+<div class="hair"></div>
+<div class="layers">
+<div class="layer"><div class="lname"><p>接口层</p></div><div class="lcells"><div class="cell red"><p>routes</p></div><div class="cell"><p>controllers</p></div></div></div>
+<div class="layer"><div class="lname"><p>业务层</p></div><div class="lcells"><div class="cell blue"><p>services</p></div><div class="cell"><p>统一错误码</p></div></div></div>
+<div class="layer"><div class="lname"><p>数据层</p></div><div class="lcells"><div class="cell gold"><p>dao · Knex</p></div><div class="cell grey"><p>MySQL / SQLite</p></div></div></div>
+</div>
+<div class="note"><p>哪一层交给 AI 重写，都能单独换、单独测，其他层不动。接口以 docs/02-api.md 为唯一事实源。</p></div>
+</div>
+<div class="page"><p>05</p></div>
+</body></html>

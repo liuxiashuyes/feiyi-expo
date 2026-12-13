@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>方向3 内容页 · 上海摩登装饰艺术</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:960pt;height:540pt;background:#17352F;font-family:"Noto Sans SC",sans-serif;position:relative;overflow:hidden}
+.frame{position:absolute;left:26pt;top:22pt;width:908pt;height:496pt;border:3pt solid #C9A24A}
+.frame2{position:absolute;left:34pt;top:30pt;width:892pt;height:480pt;border:1pt solid #C9A24A}
+.head{position:absolute;left:60pt;top:48pt;width:840pt}
+.head p{font-size:12pt;color:#C9A24A;letter-spacing:4pt}
+h1{font-family:"Noto Serif SC",serif;font-size:30pt;color:#F2E3C2;font-weight:900;margin-top:8pt;text-shadow:2pt 2pt 0 #9E2A1D}
+.arrowrow{position:absolute;left:60pt;top:132pt;width:840pt;height:64pt;display:flex;gap:4pt}
+.step{height:64pt;background:#C9A24A;clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%)}
+.step p{font-size:15pt;color:#17352F;font-weight:bold;line-height:64pt;padding-left:18pt}
+.step.on{background:#9E2A1D}.step.on p{color:#F2E3C2}
+.layers{position:absolute;left:60pt;top:226pt;width:560pt}
+.lrow{display:flex;align-items:center;margin-bottom:12pt;min-height:52pt}
+.lname{width:110pt;background:#C9A24A}
+.lname p{font-size:15pt;color:#17352F;text-align:center;line-height:52pt;font-weight:bold}
+.lcells{display:flex;flex:1;gap:6pt;margin-left:6pt}
+.cell{flex:1;border:1pt solid #C9A24A;min-height:52pt;display:flex;align-items:center;justify-content:center}
+.cell p{font-size:14pt;color:#F2E3C2}
+.cell.hot{background:#9E2A1D}.cell.hot p{color:#F2E3C2}
+.side{position:absolute;left:650pt;top:226pt;width:250pt}
+.sbox{border:1pt solid #C9A24A;min-height:80pt;margin-bottom:12pt;padding:12pt}
+.sbox p{font-size:14pt;color:#F2E3C2;line-height:1.6}
+.sbox p.k{font-size:11pt;color:#C9A24A;letter-spacing:2pt;margin-bottom:8pt}
+.footbar{position:absolute;left:60pt;top:452pt;width:840pt;height:38pt;background:#9E2A1D}
+.footbar p{font-size:13pt;color:#F2E3C2;line-height:38pt;padding-left:18pt;letter-spacing:1pt}
+</style></head><body>
+<div class="frame"></div><div class="frame2"></div>
+<div class="head"><p>02 · 功能实现</p><h1>后端分四层，两端共用一套接口</h1></div>
+<div class="arrowrow">
+<div class="step" style="width:24%"><p>选题</p></div><div class="step" style="width:24%"><p>功能</p></div>
+<div class="step on" style="width:24%"><p>AI 使用</p></div><div class="step" style="width:24%"><p>合规</p></div>
+</div>
+<div class="layers">
+<div class="lrow"><div class="lname"><p>接口层</p></div><div class="lcells"><div class="cell hot"><p>routes</p></div><div class="cell"><p>controllers</p></div></div></div>
+<div class="lrow"><div class="lname"><p>业务层</p></div><div class="lcells"><div class="cell"><p>services</p></div><div class="cell"><p>统一错误码</p></div></div></div>
+<div class="lrow"><div class="lname"><p>数据层</p></div><div class="lcells"><div class="cell"><p>dao · Knex</p></div><div class="cell"><p>MySQL / SQLite</p></div></div></div>
+</div>
+<div class="side">
+<div class="sbox"><p class="k">接口约定</p><p>以 docs/02-api.md 为唯一事实源，两端不自行假设字段</p></div>
+<div class="sbox"><p class="k">自测</p><p>33 条用例逐层跑，错误不回堆栈</p></div>
+</div>
+<div class="footbar"><p>八道工序是阶梯，四段主线是箭头——结构从广绣本身长出来</p></div>
+</body></html>

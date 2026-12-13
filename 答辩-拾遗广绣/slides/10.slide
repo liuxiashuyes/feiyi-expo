@@ -1,60 +1,60 @@
 <Slide style={{ width: 1280, height: 720, background: '#FDFBF5', padding: '60px', display: 'flex', flexDirection: 'column' }}>
-  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>09 / 证据</Text>
-  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>每个结论背后，都有一条能重跑的脚本</Text>
+  <Text style={{ fontSize: 14, color: '#C9A961', letterSpacing: 3 }}>09 / 返工</Text>
+  <Text style={{ fontSize: 36, fontFamily: 'SimSun', fontWeight: 'bold', color: '#1A1A1A', marginTop: 10 }}>返工记录：路由、数据、界面各踩了一个坑</Text>
   <Box style={{ width: 1160, height: 1, background: '#C9A961', opacity: 0.5, marginTop: 14 }} />
 
-  <Box style={{ flexDirection: 'row', marginTop: 34, gap: 56, flex: 1 }}>
-    <Box style={{ width: 420, flexDirection: 'column', justifyContent: 'center', gap: 14 }}>
-      <Text style={{ fontSize: 15, color: '#B93B28', letterSpacing: 1 }}>接口自测用例</Text>
+  <Box style={{ flexDirection: 'row', marginTop: 30, gap: 56, flex: 1 }}>
+    <Box style={{ width: 300, flexDirection: 'column', justifyContent: 'center', gap: 12 }}>
+      <Text style={{ fontSize: 15, color: '#B93B28', letterSpacing: 1 }}>交付前自查</Text>
       <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 8 }}>
-        <Text style={{ fontSize: 96, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 0.95 }}>33</Text>
-        <Text style={{ fontSize: 18, color: '#6B6357', lineHeight: 1.3 }}>条，全部通过</Text>
+        <Text style={{ fontSize: 88, fontFamily: 'SimSun', fontWeight: 'bold', color: '#B93B28', lineHeight: 0.95 }}>9</Text>
+        <Text style={{ fontSize: 18, color: '#6B6357', lineHeight: 1.3 }}>条缺陷</Text>
       </Box>
-      <Text style={{ fontSize: 16, color: '#6B6357', lineHeight: 1.65 }}>
-        SQL 注入、越权访问、分页钳制、上传白名单、限流、字段脱敏——六项检查都在这一份用例里，跑一次出一次结论。
+      <Text style={{ fontSize: 15, color: '#6B6357', lineHeight: 1.7 }}>
+        挑三条讲：一条让演示白屏，一条让数据错一天，一条让首页难看。
+      </Text>
+      <Box style={{ width: 300, height: 1, background: '#E7E2D8', marginTop: 6 }} />
+      <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.7 }}>
+        改完复测：接口 33 条全过、合规 8 项全过、17 页零控制台报错。
       </Text>
     </Box>
 
-    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'space-between' }}>
-      <Box style={{ flexDirection: 'row', gap: 44 }}>
-        <Box style={{ flexDirection: 'column', gap: 6 }}>
-          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4 }}>
-            <Text style={{ fontSize: 54, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1 }}>8</Text>
-            <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.2 }}>项</Text>
-          </Box>
-          <Text style={{ fontSize: 16, color: '#1A1A1A' }}>合规检查全过</Text>
-          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>版权 / 肖像 / AI 标识 / 隐私</Text>
-        </Box>
-        <Box style={{ flexDirection: 'column', gap: 6 }}>
-          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4 }}>
-            <Text style={{ fontSize: 54, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1 }}>17</Text>
-            <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.2 }}>页</Text>
-          </Box>
-          <Text style={{ fontSize: 16, color: '#1A1A1A' }}>页面巡检覆盖</Text>
-          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>管理端 10 页、移动端 7 页</Text>
-        </Box>
-        <Box style={{ flexDirection: 'column', gap: 6 }}>
-          <Box style={{ flexDirection: 'row', alignItems: 'flex-end', gap: 4 }}>
-            <Text style={{ fontSize: 54, fontFamily: 'SimSun', fontWeight: 'bold', color: '#2F666D', lineHeight: 1 }}>0</Text>
-            <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.2 }}>条</Text>
-          </Box>
-          <Text style={{ fontSize: 16, color: '#1A1A1A' }}>控制台报错</Text>
-          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.5 }}>截图与日志逐页存档</Text>
+    <Box style={{ flex: 1, flexDirection: 'column', justifyContent: 'center' }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingBottom: 18, borderBottom: '1px solid #E7E2D8' }}>
+        <Text style={{ width: 36, fontSize: 15, color: '#C9A961', fontFamily: 'SimSun' }}>01</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 18, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>刷新一下，页面就没了</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.6 }}>看到的是：演示时评委会自己刷新，/pages/timeline/index 在磁盘上根本没这个文件</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.6 }}>改了什么：服务端补 SPA 回退，只把「GET + 要 HTML + 无扩展名」的请求交回 index.html</Text>
         </Box>
       </Box>
 
-      <Box style={{ flexDirection: 'column', gap: 8, paddingTop: 20, borderTop: '1px solid #E7E2D8' }}>
-        <Text style={{ fontSize: 16, color: '#1A1A1A', lineHeight: 1.7 }}>
-          三端构建一次通过：管理端、移动端 H5、后端服务分别产出可部署产物；接口、合规、页面三类证据都落到「截图 + JSON」文件，答辩现场可以现场复跑。
-        </Text>
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingTop: 18, paddingBottom: 18, borderBottom: '1px solid #E7E2D8' }}>
+        <Text style={{ width: 36, fontSize: 15, color: '#C9A961', fontFamily: 'SimSun' }}>02</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 18, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>今天的留言，算到了昨天头上</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.6 }}>看到的是：概览趋势图里刚提交的留言落在前一天柱子上，数字看着对、日期是错的</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.6 }}>改了什么：统计原先按 UTC 分桶，改成用本地日期拼 key，东八区才和人对得上</Text>
+        </Box>
+      </Box>
+
+      <Box style={{ flexDirection: 'row', alignItems: 'flex-start', paddingTop: 18 }}>
+        <Text style={{ width: 36, fontSize: 15, color: '#C9A961', fontFamily: 'SimSun' }}>03</Text>
+        <Box style={{ flex: 1, flexDirection: 'column', gap: 4 }}>
+          <Text style={{ fontSize: 18, color: '#1A1A1A', fontFamily: 'SimSun', fontWeight: 'bold' }}>主视觉把标题压住了</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.6 }}>看到的是：390 宽的截图里，孔雀图自带的字和页面 H1 叠在一起，手机上尤其难看</Text>
+          <Text style={{ fontSize: 14, color: '#6B6357', lineHeight: 1.6 }}>改了什么：主视觉换成无字底图，文字全交给页面排版，七页重新截图核对</Text>
+        </Box>
       </Box>
     </Box>
   </Box>
 
-  <Box style={{ background: '#F8F2E4', borderLeft: '3px solid #B93B28', padding: '14px 18px' }}>
-    <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.6 }}>
-      不是我测过了，是给你脚本，你自己跑一遍也是这个结果。
-    </Text>
+  <Box style={{ marginTop: 'auto', flexDirection: 'column', paddingTop: 22 }}>
+    <Box style={{ background: '#F8F2E4', borderLeft: '3px solid #B93B28', padding: '14px 18px' }}>
+      <Text style={{ fontSize: 17, color: '#1A1A1A', lineHeight: 1.6 }}>
+        这三个都不是写完代码就能发现的——得把自己当成评委，把演示流程真走一遍，才会撞上。
+      </Text>
+    </Box>
+    <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right', marginTop: 8 }}>10</Text>
   </Box>
-  <Text style={{ fontSize: 14, color: '#6B6357', textAlign: 'right', marginTop: 6 }}>10</Text>
 </Slide>

@@ -1,0 +1,33 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><title>方向2 内容页 · 田中一光几何平面</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:960pt;height:540pt;background:#F5F0E3;font-family:"Noto Sans SC",sans-serif;position:relative;overflow:hidden}
+.mast{position:absolute;left:60pt;top:44pt;width:840pt;height:70pt;border-bottom:2px solid #1C1815}
+.mast p{font-size:11pt;color:#8A7E6A;letter-spacing:3pt}
+h1{font-family:"Noto Serif SC",serif;font-size:31pt;color:#1C1815;font-weight:900;margin-top:8pt}
+.figure{position:absolute;left:60pt;top:140pt;width:470pt;height:320pt}
+.big{position:absolute;left:0;top:0;width:220pt;height:220pt;background:#2F666D;border-radius:220pt 0 0 0}
+.mid{position:absolute;left:232pt;top:0;width:120pt;height:220pt;background:#B93B28}
+.small{position:absolute;left:364pt;top:110pt;width:106pt;height:110pt;background:#C9A961;border-radius:0 0 110pt 0}
+.lines{position:absolute;left:0;top:250pt;width:470pt;height:60pt;background:repeating-linear-gradient(0deg,#1C1815 0 2pt,transparent 2pt 10pt)}
+.info{position:absolute;left:566pt;top:140pt;width:334pt;height:320pt}
+.row{display:flex;border-top:1px solid #1C1815;min-height:62pt;align-items:center}
+.row:last-child{border-bottom:1px solid #1C1815}
+.label{width:96pt;font-size:11pt;color:#B93B28;letter-spacing:2pt}
+.val{flex:1;font-size:15pt;color:#1C1815;line-height:1.5}
+.note{position:absolute;left:60pt;top:480pt;width:840pt;border-top:1px solid #1C1815;padding-top:8pt}
+.note p{font-size:13pt;color:#5A5147}
+.page{position:absolute;right:60pt;top:48pt}
+.page p{font-size:11pt;color:#8A7E6A}
+</style></head><body>
+<div class="mast"><p>02 · 功能实现</p><h1>后端分四层，两端共用一套接口</h1></div>
+<div class="page"><p>05 / 12</p></div>
+<div class="figure"><div class="big"></div><div class="mid"></div><div class="small"></div><div class="lines"></div></div>
+<div class="info">
+<div class="row"><div class="label">接口层</div><div class="val">routes → controllers<br>统一格式返回</div></div>
+<div class="row"><div class="label">业务层</div><div class="val">services<br>业务判断只在这一层</div></div>
+<div class="row"><div class="label">数据层</div><div class="val">dao → Knex<br>MySQL / SQLite</div></div>
+<div class="row"><div class="label">验收</div><div class="val">33 条用例逐层自测</div></div>
+</div>
+<div class="note"><p>几何母题取自广绣丝理：四分之一圆为尾羽、细线为针步。接口以 docs/02-api.md 为唯一事实源。</p></div>
+</body></html>

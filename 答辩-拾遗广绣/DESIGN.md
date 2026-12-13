@@ -38,7 +38,7 @@
 | 7 | content | supporting | valley | 一大两小截图 + 字段清单 | 管理端 10 页与素材授权登记 |
 | 8 | content | supporting | valley | 三张手机截图错落 + 页面清单 | 移动端七页与首屏设计 |
 | 9 | content | hero | peak | 左成大片（16:9）占 55%，右侧五步竖向流程 | 讲解线：从讲解稿到成片的五步 |
-| 10 | content | hero | peak | 四锚点数字（33/8/17/0）+ 一句判断 | 测试与合规证据 |
+| 10 | content | hero | peak | 左一大数字（9 条缺陷）+ 右侧三条返工记录（看到 / 改了什么）| 交付前自查：路由、数据、界面各一处真实缺陷
 | 11 | content | supporting | valley | 左仓库信息 + 右命令块（等宽） | 交付物清单与复现方式 |
 | 12 | ending | hero | peak | 大字金句 + 落款 | 收束 |
 
